@@ -874,5 +874,10 @@
     "name": "التحليل الصرفي لكلمات القرآن الكريم",
     "file_name": "tahlil-kalimat-al-qur-an.json",
     "size_mb": "17.75"
-  }
-]
+  },
+  {
+    "id": "bridges_translation_fadel_soliman",
+    "name": "ترجمة جسور لمعاني القرآن الكريم - فاضل سليمان",
+    "file_name": "bridges_translation_fadel_soliman.sqlite.gz",
+    "size_mb": "1.39"
+  }]
