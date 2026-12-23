@@ -876,435 +876,435 @@
     "size_mb": "17.75"
   },
   {
-    "id": "bridges_translation_fadel_soliman",
-    "name": "ترجمة جسور لمعاني القرآن الكريم - فاضل سليمان",
-    "file_name": "bridges_translation_fadel_soliman.sqlite.gz",
-    "size_mb": "1.39"
+    "id": "en-sahih-international",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - صحيح إنترناشونال (Saheeh International)",
+    "file_name": "en-sahih-international.sqlite.gz",
+    "size_mb": "1.40"
   },
   {
-    "id": "az-alikhan",
-    "name": "ترجمة معاني القرآن - الأذربيجانية - Alikhan Musayev",
-    "file_name": "az-alikhan.sqlite.gz",
-    "size_mb": "1.43"
-  },
-  {
-    "id": "maududi-roman-urdu",
-    "name": "ترجمة معاني القرآن - الأردية - Abul Ala Maududi(Roman Urdu)",
-    "file_name": "maududi-roman-urdu.sqlite.gz",
-    "size_mb": "1.50"
-  },
-  {
-    "id": "bayan-ul-quran",
-    "name": "ترجمة معاني القرآن - الأردية - Bayan-ul-Quran",
-    "file_name": "bayan-ul-quran.sqlite.gz",
-    "size_mb": "1.49"
-  },
-  {
-    "id": "ur-fatah-muhammad-jalandhari",
-    "name": "ترجمة معاني القرآن - الأردية - Fatah Muhammad Jalandhari",
-    "file_name": "ur-fatah-muhammad-jalandhari.sqlite.gz",
-    "size_mb": "1.47"
-  },
-  {
-    "id": "ur-junagarri",
-    "name": "ترجمة معاني القرآن - الأردية - Maulana Muhammad Junagarhi",
-    "file_name": "ur-junagarri.sqlite.gz",
-    "size_mb": "1.47"
-  },
-  {
-    "id": "tafsir-e-usmani",
-    "name": "ترجمة معاني القرآن - الأردية - Shaykh al-Hind Mahmud al-Hasan(with Tafsir E Usmani)",
-    "file_name": "tafsir-e-usmani.sqlite.gz",
-    "size_mb": "1.41"
-  },
-  {
-    "id": "ur-al-maududi",
-    "name": "ترجمة معاني القرآن - الأردية - Tafheem e Qur'an - Syed Abu Ali Maududi",
-    "file_name": "ur-al-maududi.sqlite.gz",
-    "size_mb": "1.52"
-  },
-  {
-    "id": "sq-unknown",
-    "name": "ترجمة معاني القرآن - الألبانية - Albanian",
-    "file_name": "sq-unknown.sqlite.gz",
-    "size_mb": "1.44"
-  },
-  {
-    "id": "quran.al.ahmeti",
-    "name": "ترجمة معاني القرآن - الألبانية - Albanian Translation",
-    "file_name": "quran.al.ahmeti.sqlite.gz",
-    "size_mb": "1.44"
-  },
-  {
-    "id": "al-hasan-efendi",
-    "name": "ترجمة معاني القرآن - الألبانية - Hasan Efendi Nahi",
-    "file_name": "al-hasan-efendi.sqlite.gz",
-    "size_mb": "1.42"
-  },
-  {
-    "id": "de-bubenheim",
-    "name": "ترجمة معاني القرآن - الألمانية - Frank Bubenheim and Nadeem",
-    "file_name": "de-bubenheim.sqlite.gz",
-    "size_mb": "1.42"
-  },
-  {
-    "id": "am-sadiq",
-    "name": "ترجمة معاني القرآن - الأمهرية - Sadiq and Sani",
-    "file_name": "am-sadiq.sqlite.gz",
-    "size_mb": "1.45"
-  },
-  {
-    "id": "quran.uz.sodik",
-    "name": "ترجمة معاني القرآن - الأوزبكية - Muhammad Sodiq Muhammad Yusuf (Latin)",
-    "file_name": "quran.uz.sodik.sqlite.gz",
-    "size_mb": "1.38"
-  },
-  {
-    "id": "ug-saleh",
-    "name": "ترجمة معاني القرآن - الأويغورية - Muhammad Saleh",
-    "file_name": "ug-saleh.sqlite.gz",
-    "size_mb": "1.56"
-  },
-  {
-    "id": "es-isa-garcia",
-    "name": "ترجمة معاني القرآن - الإسبانية - Sheikh Isa Garcia",
-    "file_name": "es-isa-garcia.sqlite.gz",
-    "size_mb": "1.42"
-  },
-  {
-    "id": "quran.es.cortes",
-    "name": "ترجمة معاني القرآن - الإسبانية - Spanish Translation(Cortes)",
-    "file_name": "quran.es.cortes.sqlite.gz",
-    "size_mb": "1.38"
-  },
-  {
-    "id": "en-arberry",
-    "name": "ترجمة معاني القرآن - الإنجليزية - A. J. Arberry",
-    "file_name": "en-arberry.sqlite.gz",
-    "size_mb": "1.37"
-  },
-  {
-    "id": "en-haleem",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Abdul Haleem",
-    "file_name": "en-haleem.sqlite.gz",
-    "size_mb": "1.39"
-  },
-  {
-    "id": "en-daryabadi",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Abdul Majid Daryabadi",
-    "file_name": "en-daryabadi.sqlite.gz",
-    "size_mb": "1.39"
+    "id": "en-muhsin-khan",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محسن خان (Muhsin Khan)",
+    "file_name": "en-muhsin-khan.sqlite.gz",
+    "size_mb": "1.48"
   },
   {
     "id": "quran.en.yusufali",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Abdullah Yusuf Ali",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - عبد الله يوسف علي (Abdullah Yusuf Ali)",
     "file_name": "quran.en.yusufali.sqlite.gz",
     "size_mb": "1.44"
   },
   {
-    "id": "en-al-maududi",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Tafheem-ul-Quran - Abul Ala Maududi",
-    "file_name": "en-al-maududi.sqlite.gz",
-    "size_mb": "1.43"
-  },
-  {
-    "id": "en-ghali",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Dr. Ghali",
-    "file_name": "en-ghali.sqlite.gz",
-    "size_mb": "1.43"
-  },
-  {
-    "id": "en-maulana-wahiduddin-khan",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Maulana Wahiduddin Khan",
-    "file_name": "en-maulana-wahiduddin-khan.sqlite.gz",
-    "size_mb": "1.40"
-  },
-  {
     "id": "quran.en.pickthall",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Mohammed Marmaduke William Pickthall",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد مارمادوك بكثال (Marmaduke Pickthall)",
     "file_name": "quran.en.pickthall.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "en-taqi-usmani",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Mufti Taqi Usmani",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - المفتي محمد تقي العثماني (Mufti Taqi Usmani)",
     "file_name": "en-taqi-usmani.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "en-asad",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Muhammad Asad",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد أسد (Muhammad Asad)",
     "file_name": "en-asad.sqlite.gz",
     "size_mb": "1.49"
   },
   {
-    "id": "en-sarwar",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Muhammad Sarwar",
-    "file_name": "en-sarwar.sqlite.gz",
+    "id": "en-al-maududi",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - أبو الأعلى المودودي - تفهيم القرآن (Tafheem-ul-Quran)",
+    "file_name": "en-al-maududi.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
+    "id": "en-daryabadi",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - عبد الماجد الدريابادي (Abdul Majid Daryabadi)",
+    "file_name": "en-daryabadi.sqlite.gz",
     "size_mb": "1.39"
   },
   {
-    "id": "en-muhsin-khan",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Muhsin Khan",
-    "file_name": "en-muhsin-khan.sqlite.gz",
-    "size_mb": "1.48"
+    "id": "en-haleem",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد عبد الحليم (M. A. S. Abdel Haleem)",
+    "file_name": "en-haleem.sqlite.gz",
+    "size_mb": "1.39"
   },
   {
-    "id": "en-qaribullah",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Professor Shaykh Hasan Al-Fatih Qaribullah",
-    "file_name": "en-qaribullah.sqlite.gz",
-    "size_mb": "1.38"
-  },
-  {
-    "id": "en-sahih-international",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Saheeh International",
-    "file_name": "en-sahih-international.sqlite.gz",
-    "size_mb": "1.40"
+    "id": "en-arberry",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - آرثر آربري (A. J. Arberry)",
+    "file_name": "en-arberry.sqlite.gz",
+    "size_mb": "1.37"
   },
   {
     "id": "en-shakir",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Shakir",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد علي شاكر (M. H. Shakir)",
     "file_name": "en-shakir.sqlite.gz",
     "size_mb": "1.39"
   },
   {
-    "id": "quran.id",
-    "name": "ترجمة معاني القرآن - الإندونيسية - Indonesian Islamic affairs ministry",
-    "file_name": "quran.id.sqlite.gz",
+    "id": "en-sarwar",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد سروار (Muhammad Sarwar)",
+    "file_name": "en-sarwar.sqlite.gz",
+    "size_mb": "1.39"
+  },
+  {
+    "id": "en-ghali",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - د. غالي (Dr. Ghali)",
+    "file_name": "en-ghali.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
+    "id": "en-maulana-wahiduddin-khan",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - مولانا وحيد الدين خان (Maulana Wahiduddin Khan)",
+    "file_name": "en-maulana-wahiduddin-khan.sqlite.gz",
+    "size_mb": "1.40"
+  },
+  {
+    "id": "en-qaribullah",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - حسن الفاتح قريب الله (Hasan al-Fatih Qaribullah)",
+    "file_name": "en-qaribullah.sqlite.gz",
+    "size_mb": "1.38"
+  },
+  {
+    "id": "bridges_translation_fadel_soliman",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - مؤسسة جسور - فاضل سليمان (Bridges Foundation)",
+    "file_name": "bridges_translation_fadel_soliman.sqlite.gz",
+    "size_mb": "1.39"
+  },
+  {
+    "id": "fr-rashid-maash",
+    "name": "الترجمة الفرنسية لمعاني القرآن - رشيد معاش (Rashid Maash)",
+    "file_name": "fr-rashid-maash.sqlite.gz",
+    "size_mb": "1.44"
+  },
+  {
+    "id": "quran.fr.hamidullah",
+    "name": "الترجمة الفرنسية لمعاني القرآن - محمد حميد الله (Muhammad Hamidullah)",
+    "file_name": "quran.fr.hamidullah.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
+    "id": "es-isa-garcia",
+    "name": "الترجمة الإسبانية لمعاني القرآن - الشيخ عيسى غارسيا (Sheikh Isa Garcia)",
+    "file_name": "es-isa-garcia.sqlite.gz",
     "size_mb": "1.42"
   },
   {
-    "id": "hamza-roberto-piccardo",
-    "name": "ترجمة معاني القرآن - الإيطالية - Hamza Roberto Piccardo",
-    "file_name": "hamza-roberto-piccardo.sqlite.gz",
-    "size_mb": "1.65"
+    "id": "quran.es.cortes",
+    "name": "الترجمة الإسبانية لمعاني القرآن - خوليو كورتيس (Julio Cortes)",
+    "file_name": "quran.es.cortes.sqlite.gz",
+    "size_mb": "1.38"
   },
   {
     "id": "quran,pt.samir",
-    "name": "ترجمة معاني القرآن - البرتغالية - Portuguese Translation( Samir )",
+    "name": "الترجمة البرتغالية لمعاني القرآن - سمير (Samir)",
     "file_name": "quran,pt.samir.sqlite.gz",
     "size_mb": "1.41"
   },
   {
-    "id": "fathul-majid-bn",
-    "name": "ترجمة معاني القرآن - البنغالية - Fathul Majid",
-    "file_name": "fathul-majid-bn.sqlite.gz",
-    "size_mb": "1.50"
-  },
-  {
-    "id": "bn-rawai-al-bayan",
-    "name": "ترجمة معاني القرآن - البنغالية - Rawai Al-bayan",
-    "file_name": "bn-rawai-al-bayan.sqlite.gz",
-    "size_mb": "1.50"
-  },
-  {
-    "id": "bn-sheikh-mujibur-rahman",
-    "name": "ترجمة معاني القرآن - البنغالية - Sheikh Mujibur Rahman",
-    "file_name": "bn-sheikh-mujibur-rahman.sqlite.gz",
-    "size_mb": "1.50"
-  },
-  {
-    "id": "bn-taisirul-quran",
-    "name": "ترجمة معاني القرآن - البنغالية - Taisirul Quran",
-    "file_name": "bn-taisirul-quran.sqlite.gz",
-    "size_mb": "1.53"
-  },
-  {
-    "id": "bs-unknown",
-    "name": "ترجمة معاني القرآن - البوسنية - Muhamed Mehanović",
-    "file_name": "bs-unknown.sqlite.gz",
-    "size_mb": "1.40"
-  },
-  {
-    "id": "pl-jozef-bielawski",
-    "name": "ترجمة معاني القرآن - البولندية - Józef Bielawski",
-    "file_name": "pl-jozef-bielawski.sqlite.gz",
-    "size_mb": "1.41"
-  },
-  {
-    "id": "ta-jan-trust",
-    "name": "ترجمة معاني القرآن - التاميلية - Jaan Trust Foundation",
-    "file_name": "ta-jan-trust.sqlite.gz",
-    "size_mb": "1.64"
-  },
-  {
-    "id": "quran.th.quran.complex",
-    "name": "ترجمة معاني القرآن - التايلاندية - King Fahad Quran Complex",
-    "file_name": "quran.th.quran.complex.sqlite.gz",
-    "size_mb": "1.54"
-  },
-  {
-    "id": "tt-unknow",
-    "name": "ترجمة معاني القرآن - التتارية - Tatar",
-    "file_name": "tt-unknow.sqlite.gz",
-    "size_mb": "1.62"
-  },
-  {
-    "id": "tr-hamdi",
-    "name": "ترجمة معاني القرآن - التركية - Elmalili Hamdi Yazir",
-    "file_name": "tr-hamdi.sqlite.gz",
-    "size_mb": "1.43"
-  },
-  {
-    "id": "quran.tr.diyanet",
-    "name": "ترجمة معاني القرآن - التركية - Turkish Translation(Diyanet)",
-    "file_name": "quran.tr.diyanet.sqlite.gz",
-    "size_mb": "1.43"
-  },
-  {
-    "id": "cs-unknown",
-    "name": "ترجمة معاني القرآن - التشيكية - Czech",
-    "file_name": "cs-unknown.sqlite.gz",
-    "size_mb": "1.42"
-  },
-  {
-    "id": "ml-shaikh-aboobakr-ibrahim-ali",
-    "name": "ترجمة معاني القرآن - الديفهية - Abu Bakr Ibrahim Ali (Bakurube)",
-    "file_name": "ml-shaikh-aboobakr-ibrahim-ali.sqlite.gz",
-    "size_mb": "1.91"
-  },
-  {
-    "id": "dv-unknow",
-    "name": "ترجمة معاني القرآن - الديفهية - Office of the president of Maldives",
-    "file_name": "dv-unknow.sqlite.gz",
-    "size_mb": "1.56"
-  },
-  {
     "id": "ru-abu-adel",
-    "name": "ترجمة معاني القرآن - الروسية - Abu Adel",
+    "name": "الترجمة الروسية لمعاني القرآن - أبو عادل (Abu Adel)",
     "file_name": "ru-abu-adel.sqlite.gz",
     "size_mb": "1.82"
   },
   {
+    "id": "quran.ru.kuliev",
+    "name": "الترجمة الروسية لمعاني القرآن - إلمير كولييف (Elmir Kuliev)",
+    "file_name": "quran.ru.kuliev.sqlite.gz",
+    "size_mb": "1.46"
+  },
+  {
     "id": "ru-gordy",
-    "name": "ترجمة معاني القرآن - الروسية - Gordy Semyonovich Sablukov",
+    "name": "الترجمة الروسية لمعاني القرآن - غوردي سابلوكوف (Gordy Sablukov)",
     "file_name": "ru-gordy.sqlite.gz",
     "size_mb": "1.47"
   },
   {
     "id": "ru-nuri",
-    "name": "ترجمة معاني القرآن - الروسية - Magomed-Nuri Osmanovich Osmanov",
+    "name": "الترجمة الروسية لمعاني القرآن - ماغوميد نوري عثمانوف (Magomed-Nuri Osmanov)",
     "file_name": "ru-nuri.sqlite.gz",
     "size_mb": "1.50"
   },
   {
     "id": "ru-ministry-of-awqaf",
-    "name": "ترجمة معاني القرآن - الروسية - Ministry of Awqaf, Egypt",
+    "name": "الترجمة الروسية لمعاني القرآن - وزارة الأوقاف المصرية (Ministry of Awqaf, Egypt)",
     "file_name": "ru-ministry-of-awqaf.sqlite.gz",
     "size_mb": "1.89"
   },
   {
-    "id": "quran.ru.kuliev",
-    "name": "ترجمة معاني القرآن - الروسية - Russian Translation ( Elmir Kuliev )",
-    "file_name": "quran.ru.kuliev.sqlite.gz",
-    "size_mb": "1.46"
+    "id": "de-bubenheim",
+    "name": "الترجمة الألمانية لمعاني القرآن - فرانك بوبنهايم وناديم إلياس (Bubenheim & Nadeem)",
+    "file_name": "de-bubenheim.sqlite.gz",
+    "size_mb": "1.42"
   },
   {
-    "id": "ro-grigore",
-    "name": "ترجمة معاني القرآن - الرومانية - Grigore",
-    "file_name": "ro-grigore.sqlite.gz",
-    "size_mb": "1.39"
+    "id": "tr-hamdi",
+    "name": "الترجمة التركية لمعاني القرآن - إلمعلي حميد يازير (Elmalili Hamdi Yazir)",
+    "file_name": "tr-hamdi.sqlite.gz",
+    "size_mb": "1.43"
   },
   {
-    "id": "sw-ali-muhsin",
-    "name": "ترجمة معاني القرآن - السواحيلية - Ali Muhsin Al-Barwani",
-    "file_name": "sw-ali-muhsin.sqlite.gz",
-    "size_mb": "1.37"
+    "id": "quran.tr.diyanet",
+    "name": "الترجمة التركية لمعاني القرآن - رئاسة الشؤون الدينية التركية (Diyanet)",
+    "file_name": "quran.tr.diyanet.sqlite.gz",
+    "size_mb": "1.43"
   },
   {
-    "id": "sv-knut",
-    "name": "ترجمة معاني القرآن - السويدية - Knut Bernström",
-    "file_name": "sv-knut.sqlite.gz",
+    "id": "maududi-roman-urdu",
+    "name": "الترجمة الأردية لمعاني القرآن - أبو الأعلى المودودي - بالأحرف اللاتينية (Roman Urdu)",
+    "file_name": "maududi-roman-urdu.sqlite.gz",
+    "size_mb": "1.50"
+  },
+  {
+    "id": "ur-al-maududi",
+    "name": "الترجمة الأردية لمعاني القرآن - أبو الأعلى المودودي - تفهيم القرآن (Tafheem e Qur'an)",
+    "file_name": "ur-al-maududi.sqlite.gz",
+    "size_mb": "1.52"
+  },
+  {
+    "id": "bayan-ul-quran",
+    "name": "الترجمة الأردية لمعاني القرآن - بيان القرآن (Bayan-ul-Quran)",
+    "file_name": "bayan-ul-quran.sqlite.gz",
+    "size_mb": "1.49"
+  },
+  {
+    "id": "ur-fatah-muhammad-jalandhari",
+    "name": "الترجمة الأردية لمعاني القرآن - فتح محمد جالندري (Fateh Muhammad Jalandhari)",
+    "file_name": "ur-fatah-muhammad-jalandhari.sqlite.gz",
     "size_mb": "1.47"
   },
   {
-    "id": "so-mahmud-abduh",
-    "name": "ترجمة معاني القرآن - الصومالية - Mahmud Muhammad Abduh",
-    "file_name": "so-mahmud-abduh.sqlite.gz",
-    "size_mb": "1.39"
+    "id": "ur-junagarri",
+    "name": "الترجمة الأردية لمعاني القرآن - محمد جوناجري (Muhammad Junagarhi)",
+    "file_name": "ur-junagarri.sqlite.gz",
+    "size_mb": "1.47"
   },
   {
-    "id": "quran.zh.ma.jain",
-    "name": "ترجمة معاني القرآن - الصينية - Ma Jain (Simplified)",
-    "file_name": "quran.zh.ma.jain.sqlite.gz",
-    "size_mb": "1.38"
+    "id": "tafsir-e-usmani",
+    "name": "الترجمة الأردية لمعاني القرآن - محمود الحسن - تفسير عثماني (Tafsir-e-Usmani)",
+    "file_name": "tafsir-e-usmani.sqlite.gz",
+    "size_mb": "1.41"
   },
   {
-    "id": "tg-ayati",
-    "name": "ترجمة معاني القرآن - الطاجيكية - Abdol Mohammad Ayati",
-    "file_name": "tg-ayati.sqlite.gz",
-    "size_mb": "1.44"
+    "id": "bn-sheikh-mujibur-rahman",
+    "name": "الترجمة البنغالية لمعاني القرآن - الشيخ مجيب الرحمن (Sheikh Mujibur Rahman)",
+    "file_name": "bn-sheikh-mujibur-rahman.sqlite.gz",
+    "size_mb": "1.50"
+  },
+  {
+    "id": "bn-taisirul-quran",
+    "name": "الترجمة البنغالية لمعاني القرآن - تيسير القرآن (Taisirul Quran)",
+    "file_name": "bn-taisirul-quran.sqlite.gz",
+    "size_mb": "1.53"
+  },
+  {
+    "id": "bn-rawai-al-bayan",
+    "name": "الترجمة البنغالية لمعاني القرآن - روائع البيان (Rawai al-Bayan)",
+    "file_name": "bn-rawai-al-bayan.sqlite.gz",
+    "size_mb": "1.50"
+  },
+  {
+    "id": "fathul-majid-bn",
+    "name": "الترجمة البنغالية لمعاني القرآن - فتح المجيد (Fathul Majid)",
+    "file_name": "fathul-majid-bn.sqlite.gz",
+    "size_mb": "1.50"
+  },
+  {
+    "id": "quran.id",
+    "name": "الترجمة الإندونيسية لمعاني القرآن - وزارة الشؤون الدينية الإندونيسية (Indonesian Ministry of Religious Affairs)",
+    "file_name": "quran.id.sqlite.gz",
+    "size_mb": "1.42"
   },
   {
     "id": "fr-hussein-taji",
-    "name": "ترجمة معاني القرآن - الفارسية - Hussein Taji Kal Dari",
+    "name": "الترجمة الفارسية لمعاني القرآن - حسين تاجي كلدري (Hussein Taji Kal Dari)",
     "file_name": "fr-hussein-taji.sqlite.gz",
     "size_mb": "1.47"
   },
   {
-    "id": "quran.fr.hamidullah",
-    "name": "ترجمة معاني القرآن - الفرنسية - Muhammad Hamidullah",
-    "file_name": "quran.fr.hamidullah.sqlite.gz",
-    "size_mb": "1.43"
+    "id": "quran.zh.ma.jain",
+    "name": "الترجمة الصينية لمعاني القرآن - ما جين - الحرف المبسط (Ma Jain, Simplified)",
+    "file_name": "quran.zh.ma.jain.sqlite.gz",
+    "size_mb": "1.38"
   },
   {
-    "id": "fr-rashid-maash",
-    "name": "ترجمة معاني القرآن - الفرنسية - Rashid Maash",
-    "file_name": "fr-rashid-maash.sqlite.gz",
-    "size_mb": "1.44"
+    "id": "quran.ha.abubakar",
+    "name": "الترجمة الهوسا لمعاني القرآن - أبو بكر محمود جومي (Abubakar Gumi)",
+    "file_name": "quran.ha.abubakar.sqlite.gz",
+    "size_mb": "1.39"
   },
   {
-    "id": "fi-unknown",
-    "name": "ترجمة معاني القرآن - الفنلندية - Finnish",
-    "file_name": "fi-unknown.sqlite.gz",
-    "size_mb": "1.43"
+    "id": "sw-ali-muhsin",
+    "name": "الترجمة السواحيلية لمعاني القرآن - علي محسن البرواني (Ali Muhsin Al-Barwani)",
+    "file_name": "sw-ali-muhsin.sqlite.gz",
+    "size_mb": "1.37"
   },
   {
-    "id": "ko-unknown",
-    "name": "ترجمة معاني القرآن - الكورية - Korean",
-    "file_name": "ko-unknown.sqlite.gz",
-    "size_mb": "1.43"
+    "id": "ta-jan-trust",
+    "name": "الترجمة التاميلية لمعاني القرآن - مؤسسة جعان ترست (Jaan Trust Foundation)",
+    "file_name": "ta-jan-trust.sqlite.gz",
+    "size_mb": "1.64"
   },
   {
     "id": "quran.ml.abdul.hameed",
-    "name": "ترجمة معاني القرآن - المالايالامية - Malay Translation(Abdul Hameed and Kunhi)",
+    "name": "الترجمة المالايالامية لمعاني القرآن - عبد الحميد وكنهي (Abdul Hameed & Kunhi)",
     "file_name": "quran.ml.abdul.hameed.sqlite.gz",
     "size_mb": "1.58"
   },
   {
     "id": "ml-karakunnu",
-    "name": "ترجمة معاني القرآن - المالايالامية - Muhammad Karakunnu and Vanidas Elayavoor",
+    "name": "الترجمة المالايالامية لمعاني القرآن - محمد كركونو وفانيداس إيلايافور (Karakunnu & Elayavoor)",
     "file_name": "ml-karakunnu.sqlite.gz",
     "size_mb": "1.56"
   },
   {
-    "id": "qoran-imqaddes",
-    "name": "ترجمة معاني القرآن - المالطية - Il-Qoran Imqaddes",
-    "file_name": "qoran-imqaddes.sqlite.gz",
+    "id": "ja-ryoichi-mita",
+    "name": "الترجمة اليابانية لمعاني القرآن - ريويتشي ميتا (Ryoichi Mita)",
+    "file_name": "ja-ryoichi-mita.sqlite.gz",
     "size_mb": "1.46"
   },
   {
-    "id": "no-unknown",
-    "name": "ترجمة معاني القرآن - النرويجية - Norwegian",
-    "file_name": "no-unknown.sqlite.gz",
-    "size_mb": "1.37"
+    "id": "ko-unknown",
+    "name": "الترجمة الكورية لمعاني القرآن - ترجمة كورية (Korean)",
+    "file_name": "ko-unknown.sqlite.gz",
+    "size_mb": "1.43"
   },
   {
-    "id": "quran.ha.abubakar",
-    "name": "ترجمة معاني القرآن - الهوسا - Hausa Translation(Abubakar Gumi)",
-    "file_name": "quran.ha.abubakar.sqlite.gz",
-    "size_mb": "1.39"
+    "id": "hamza-roberto-piccardo",
+    "name": "الترجمة الإيطالية لمعاني القرآن - حمزة روبيرتو بيكاردو (Hamza Roberto Piccardo)",
+    "file_name": "hamza-roberto-piccardo.sqlite.gz",
+    "size_mb": "1.65"
   },
   {
     "id": "nl_sofian_s._siregar",
-    "name": "ترجمة معاني القرآن - الهولندية - Sofian S. Siregar",
+    "name": "الترجمة الهولندية لمعاني القرآن - صوفيان سيريغار (Sofian S. Siregar)",
     "file_name": "nl_sofian_s._siregar.sqlite.gz",
     "size_mb": "1.42"
   },
   {
-    "id": "ja-ryoichi-mita",
-    "name": "ترجمة معاني القرآن - اليابانية - Ryoichi Mita",
-    "file_name": "ja-ryoichi-mita.sqlite.gz",
+    "id": "pl-jozef-bielawski",
+    "name": "الترجمة البولندية لمعاني القرآن - يوزف بيالافسكي (Jozef Bielawski)",
+    "file_name": "pl-jozef-bielawski.sqlite.gz",
+    "size_mb": "1.41"
+  },
+  {
+    "id": "quran.th.quran.complex",
+    "name": "الترجمة التايلاندية لمعاني القرآن - مجمع الملك فهد لطباعة المصحف الشريف (King Fahd Quran Complex)",
+    "file_name": "quran.th.quran.complex.sqlite.gz",
+    "size_mb": "1.54"
+  },
+  {
+    "id": "so-mahmud-abduh",
+    "name": "الترجمة الصومالية لمعاني القرآن - محمود محمد عبده (Mahmud Muhammad Abduh)",
+    "file_name": "so-mahmud-abduh.sqlite.gz",
+    "size_mb": "1.39"
+  },
+  {
+    "id": "quran.uz.sodik",
+    "name": "الترجمة الأوزبكية لمعاني القرآن - محمد صادق محمد يوسف (Muhammad Sodiq Muhammad Yusuf)",
+    "file_name": "quran.uz.sodik.sqlite.gz",
+    "size_mb": "1.38"
+  },
+  {
+    "id": "az-alikhan",
+    "name": "الترجمة الأذربيجانية لمعاني القرآن - علي خان موساييف (Alikhan Musayev)",
+    "file_name": "az-alikhan.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
+    "id": "tt-unknow",
+    "name": "الترجمة التتارية لمعاني القرآن - ترجمة تتارية (Tatar)",
+    "file_name": "tt-unknow.sqlite.gz",
+    "size_mb": "1.62"
+  },
+  {
+    "id": "tg-ayati",
+    "name": "الترجمة الطاجيكية لمعاني القرآن - عبد المحمد آياتي (Abdol Mohammad Ayati)",
+    "file_name": "tg-ayati.sqlite.gz",
+    "size_mb": "1.44"
+  },
+  {
+    "id": "ug-saleh",
+    "name": "الترجمة الأويغورية لمعاني القرآن - محمد صالح (Muhammad Saleh)",
+    "file_name": "ug-saleh.sqlite.gz",
+    "size_mb": "1.56"
+  },
+  {
+    "id": "quran.al.ahmeti",
+    "name": "الترجمة الألبانية لمعاني القرآن - أحمدي (Ahmeti)",
+    "file_name": "quran.al.ahmeti.sqlite.gz",
+    "size_mb": "1.44"
+  },
+  {
+    "id": "sq-unknown",
+    "name": "الترجمة الألبانية لمعاني القرآن - ترجمة ألبانية (Albanian)",
+    "file_name": "sq-unknown.sqlite.gz",
+    "size_mb": "1.44"
+  },
+  {
+    "id": "al-hasan-efendi",
+    "name": "الترجمة الألبانية لمعاني القرآن - حسن أفندي ناهي (Hasan Efendi Nahi)",
+    "file_name": "al-hasan-efendi.sqlite.gz",
+    "size_mb": "1.42"
+  },
+  {
+    "id": "bs-unknown",
+    "name": "الترجمة البوسنية لمعاني القرآن - محمد مهانوفيتش (Muhamed Mehanovic)",
+    "file_name": "bs-unknown.sqlite.gz",
+    "size_mb": "1.40"
+  },
+  {
+    "id": "cs-unknown",
+    "name": "الترجمة التشيكية لمعاني القرآن - ترجمة تشيكية (Czech)",
+    "file_name": "cs-unknown.sqlite.gz",
+    "size_mb": "1.42"
+  },
+  {
+    "id": "sv-knut",
+    "name": "الترجمة السويدية لمعاني القرآن - كنوت بيرنستروم (Knut Bernstrom)",
+    "file_name": "sv-knut.sqlite.gz",
+    "size_mb": "1.47"
+  },
+  {
+    "id": "no-unknown",
+    "name": "الترجمة النرويجية لمعاني القرآن - ترجمة نرويجية (Norwegian)",
+    "file_name": "no-unknown.sqlite.gz",
+    "size_mb": "1.37"
+  },
+  {
+    "id": "fi-unknown",
+    "name": "الترجمة الفنلندية لمعاني القرآن - ترجمة فنلندية (Finnish)",
+    "file_name": "fi-unknown.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
+    "id": "ro-grigore",
+    "name": "الترجمة الرومانية لمعاني القرآن - غريغوري (Grigore)",
+    "file_name": "ro-grigore.sqlite.gz",
+    "size_mb": "1.39"
+  },
+  {
+    "id": "am-sadiq",
+    "name": "الترجمة الأمهرية لمعاني القرآن - صادق وصاني (Sadiq & Sani)",
+    "file_name": "am-sadiq.sqlite.gz",
+    "size_mb": "1.45"
+  },
+  {
+    "id": "qoran-imqaddes",
+    "name": "الترجمة المالطية لمعاني القرآن - القرآن المقدس (Il-Qoran Imqaddes)",
+    "file_name": "qoran-imqaddes.sqlite.gz",
     "size_mb": "1.46"
+  },
+  {
+    "id": "ml-shaikh-aboobakr-ibrahim-ali",
+    "name": "الترجمة الديفهية لمعاني القرآن - أبو بكر إبراهيم علي (Abu Bakr Ibrahim Ali)",
+    "file_name": "ml-shaikh-aboobakr-ibrahim-ali.sqlite.gz",
+    "size_mb": "1.91"
+  },
+  {
+    "id": "dv-unknow",
+    "name": "الترجمة الديفهية لمعاني القرآن - مكتب رئيس جزر المالديف (Office of the President of Maldives)",
+    "file_name": "dv-unknow.sqlite.gz",
+    "size_mb": "1.56"
   }
 ]
