@@ -1008,6 +1008,12 @@
     "size_mb": "1.43"
   },
   {
+    "id": "en-ghali",
+    "name": "ترجمة معاني القرآن - الإنجليزية - Dr. Ghali",
+    "file_name": "en-ghali.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
     "id": "en-maulana-wahiduddin-khan",
     "name": "ترجمة معاني القرآن - الإنجليزية - Maulana Wahiduddin Khan",
     "file_name": "en-maulana-wahiduddin-khan.sqlite.gz",
@@ -1036,6 +1042,12 @@
     "name": "ترجمة معاني القرآن - الإنجليزية - Muhammad Sarwar",
     "file_name": "en-sarwar.sqlite.gz",
     "size_mb": "1.39"
+  },
+  {
+    "id": "en-muhsin-khan",
+    "name": "ترجمة معاني القرآن - الإنجليزية - Muhsin Khan",
+    "file_name": "en-muhsin-khan.sqlite.gz",
+    "size_mb": "1.48"
   },
   {
     "id": "en-qaribullah",
@@ -1294,17 +1306,5 @@
     "name": "ترجمة معاني القرآن - اليابانية - Ryoichi Mita",
     "file_name": "ja-ryoichi-mita.sqlite.gz",
     "size_mb": "1.46"
-  },
-  {
-    "id": "en-ghali",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Dr. Ghali",
-    "file_name": "en-ghali.sqlite.gz",
-    "size_mb": "1.43"
-  },
-  {
-    "id": "en-muhsin-khan",
-    "name": "ترجمة معاني القرآن - الإنجليزية - Muhsin Khan",
-    "file_name": "en-muhsin-khan.sqlite.gz",
-    "size_mb": "1.48"
   }
 ]
