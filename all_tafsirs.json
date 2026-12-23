@@ -1086,6 +1086,12 @@
     "size_mb": "1.41"
   },
   {
+    "id": "maulana-wahid-uddin-khan-urdu",
+    "name": "الترجمة الأردية لمعاني القرآن - مولانا وحيد الدين خان (Maulana Wahiduddin Khan)",
+    "file_name": "maulana-wahid-uddin-khan-urdu.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
     "id": "bn-sheikh-mujibur-rahman",
     "name": "الترجمة البنغالية لمعاني القرآن - الشيخ مجيب الرحمن (Sheikh Mujibur Rahman)",
     "file_name": "bn-sheikh-mujibur-rahman.sqlite.gz",
@@ -1200,6 +1206,12 @@
     "size_mb": "1.39"
   },
   {
+    "id": "moore-rwwad",
+    "name": "الترجمة المورية لمعاني القرآن - مركز رواد للترجمة (Moore rwwad)",
+    "file_name": "moore-rwwad.sqlite.gz",
+    "size_mb": "1.40"
+  },
+  {
     "id": "quran.uz.sodik",
     "name": "الترجمة الأوزبكية لمعاني القرآن - محمد صادق محمد يوسف (Muhammad Sodiq Muhammad Yusuf)",
     "file_name": "quran.uz.sodik.sqlite.gz",
@@ -1252,6 +1264,12 @@
     "name": "الترجمة البوسنية لمعاني القرآن - محمد مهانوفيتش (Muhamed Mehanovic)",
     "file_name": "bs-unknown.sqlite.gz",
     "size_mb": "1.40"
+  },
+  {
+    "id": "chechen-translation",
+    "name": "الترجمة الشيشانية لمعاني القرآن - ماغوميد ماغوميدوف (Magomed Magomedov)",
+    "file_name": "chechen-translation.sqlite.gz",
+    "size_mb": "1.48"
   },
   {
     "id": "cs-unknown",
