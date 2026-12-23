@@ -877,799 +877,799 @@
   },
   {
     "id": "en-sahih-international",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - صحيح إنترناشونال (Saheeh International)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - صحيح إنترناشونال (English Translation of the Meanings of the Quran - Saheeh International)",
     "file_name": "en-sahih-international.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "en-muhsin-khan",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - محسن خان (Muhsin Khan)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محسن خان (English Translation of the Meanings of the Quran - Muhsin Khan)",
     "file_name": "en-muhsin-khan.sqlite.gz",
     "size_mb": "1.48"
   },
   {
     "id": "quran.en.yusufali",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - عبد الله يوسف علي (Abdullah Yusuf Ali)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - عبد الله يوسف علي (English Translation of the Meanings of the Quran - Abdullah Yusuf Ali)",
     "file_name": "quran.en.yusufali.sqlite.gz",
     "size_mb": "1.44"
   },
   {
     "id": "quran.en.pickthall",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد مارمادوك بكثال (Marmaduke Pickthall)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد مارمادوك بكثال (English Translation of the Meanings of the Quran - Marmaduke Pickthall)",
     "file_name": "quran.en.pickthall.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "en-taqi-usmani",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - المفتي محمد تقي العثماني (Mufti Taqi Usmani)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - المفتي محمد تقي العثماني (English Translation of the Meanings of the Quran - Mufti Taqi Usmani)",
     "file_name": "en-taqi-usmani.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "en-asad",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد أسد (Muhammad Asad)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد أسد (English Translation of the Meanings of the Quran - Muhammad Asad)",
     "file_name": "en-asad.sqlite.gz",
     "size_mb": "1.49"
   },
   {
     "id": "en-al-maududi",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - أبو الأعلى المودودي - تفهيم القرآن (Tafheem-ul-Quran)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - أبو الأعلى المودودي - تفهيم القرآن (English Translation of the Meanings of the Quran - Tafheem-ul-Quran)",
     "file_name": "en-al-maududi.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "en-daryabadi",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - عبد الماجد الدريابادي (Abdul Majid Daryabadi)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - عبد الماجد الدريابادي (English Translation of the Meanings of the Quran - Abdul Majid Daryabadi)",
     "file_name": "en-daryabadi.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "en-haleem",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد عبد الحليم (M. A. S. Abdel Haleem)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد عبد الحليم (English Translation of the Meanings of the Quran - M. A. S. Abdel Haleem)",
     "file_name": "en-haleem.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "en-arberry",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - آرثر آربري (A. J. Arberry)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - آرثر آربري (English Translation of the Meanings of the Quran - A. J. Arberry)",
     "file_name": "en-arberry.sqlite.gz",
     "size_mb": "1.37"
   },
   {
     "id": "en-shakir",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد علي شاكر (M. H. Shakir)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد علي شاكر (English Translation of the Meanings of the Quran - M. H. Shakir)",
     "file_name": "en-shakir.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "en-sarwar",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد سروار (Muhammad Sarwar)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - محمد سروار (English Translation of the Meanings of the Quran - Muhammad Sarwar)",
     "file_name": "en-sarwar.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "en-ghali",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - د. غالي (Dr. Ghali)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - د. غالي (English Translation of the Meanings of the Quran - Dr. Ghali)",
     "file_name": "en-ghali.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "en-maulana-wahiduddin-khan",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - مولانا وحيد الدين خان (Maulana Wahiduddin Khan)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - مولانا وحيد الدين خان (English Translation of the Meanings of the Quran - Maulana Wahiduddin Khan)",
     "file_name": "en-maulana-wahiduddin-khan.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "en-qaribullah",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - حسن الفاتح قريب الله (Hasan al-Fatih Qaribullah)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - حسن الفاتح قريب الله (English Translation of the Meanings of the Quran - Hasan al-Fatih Qaribullah)",
     "file_name": "en-qaribullah.sqlite.gz",
     "size_mb": "1.38"
   },
   {
     "id": "bridges_translation_fadel_soliman",
-    "name": "الترجمة الإنجليزية لمعاني القرآن - مؤسسة جسور - فاضل سليمان (Bridges Foundation)",
+    "name": "الترجمة الإنجليزية لمعاني القرآن - مؤسسة جسور - فاضل سليمان (English Translation of the Meanings of the Quran - Bridges Foundation)",
     "file_name": "bridges_translation_fadel_soliman.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "fr-rashid-maash",
-    "name": "الترجمة الفرنسية لمعاني القرآن - رشيد معاش (Rashid Maash)",
+    "name": "الترجمة الفرنسية لمعاني القرآن - رشيد معاش (Traduction française des sens du Coran - Rashid Maash)",
     "file_name": "fr-rashid-maash.sqlite.gz",
     "size_mb": "1.44"
   },
   {
     "id": "quran.fr.hamidullah",
-    "name": "الترجمة الفرنسية لمعاني القرآن - محمد حميد الله (Muhammad Hamidullah)",
+    "name": "الترجمة الفرنسية لمعاني القرآن - محمد حميد الله (Traduction française des sens du Coran - Muhammad Hamidullah)",
     "file_name": "quran.fr.hamidullah.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "qc-136-french",
-    "name": "الترجمة الفرنسية لمعاني القرآن - مؤسسة المنتدى الإسلامي (Montada Islamic Foundation)",
+    "name": "الترجمة الفرنسية لمعاني القرآن - مؤسسة المنتدى الإسلامي (Traduction française des sens du Coran - Montada Islamic Foundation)",
     "file_name": "qc-136-french.sqlite.gz",
     "size_mb": "1.45"
   },
   {
     "id": "es-isa-garcia",
-    "name": "الترجمة الإسبانية لمعاني القرآن - الشيخ عيسى غارسيا (Sheikh Isa Garcia)",
+    "name": "الترجمة الإسبانية لمعاني القرآن - الشيخ عيسى غارسيا (Traducción al español de los significados del Corán - Sheikh Isa Garcia)",
     "file_name": "es-isa-garcia.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "quran.es.cortes",
-    "name": "الترجمة الإسبانية لمعاني القرآن - خوليو كورتيس (Julio Cortes)",
+    "name": "الترجمة الإسبانية لمعاني القرآن - خوليو كورتيس (Traducción al español de los significados del Corán - Julio Cortes)",
     "file_name": "quran.es.cortes.sqlite.gz",
     "size_mb": "1.38"
   },
   {
     "id": "qc-140-spanish",
-    "name": "الترجمة الإسبانية لمعاني القرآن - مؤسسة المنتدى الإسلامي (Montada Islamic Foundation)",
+    "name": "الترجمة الإسبانية لمعاني القرآن - مؤسسة المنتدى الإسلامي (Traducción al español de los significados del Corán - Montada Islamic Foundation)",
     "file_name": "qc-140-spanish.sqlite.gz",
     "size_mb": "1.47"
   },
   {
     "id": "qc-199-spanish",
-    "name": "الترجمة الإسبانية لمعاني القرآن - مركز نور الدولي (Noor International Center)",
+    "name": "الترجمة الإسبانية لمعاني القرآن - مركز نور الدولي (Traducción al español de los significados del Corán - Noor International Center)",
     "file_name": "qc-199-spanish.sqlite.gz",
     "size_mb": "1.47"
   },
   {
     "id": "quran,pt.samir",
-    "name": "الترجمة البرتغالية لمعاني القرآن - سمير (Samir El-Hayek)",
+    "name": "الترجمة البرتغالية لمعاني القرآن - سمير (Tradução para o português dos significados do Alcorão - Samir El-Hayek)",
     "file_name": "quran,pt.samir.sqlite.gz",
     "size_mb": "1.41"
   },
   {
     "id": "qc-103-portuguese",
-    "name": "الترجمة البرتغالية لمعاني القرآن - حلمي نصر (Helmi Nasr)",
+    "name": "الترجمة البرتغالية لمعاني القرآن - حلمي نصر (Tradução para o português dos significados do Alcorão - Helmi Nasr)",
     "file_name": "qc-103-portuguese.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "ru-abu-adel",
-    "name": "الترجمة الروسية لمعاني القرآن - أبو عادل (Абу Адель)",
+    "name": "الترجمة الروسية لمعاني القرآن - أبو عادل (Перевод смыслов Корана на русский язык - Абу Адель)",
     "file_name": "ru-abu-adel.sqlite.gz",
     "size_mb": "1.82"
   },
   {
     "id": "quran.ru.kuliev",
-    "name": "الترجمة الروسية لمعاني القرآن - إلمير كولييف (Эльмир Кулиев)",
+    "name": "الترجمة الروسية لمعاني القرآن - إلمير كولييف (Перевод смыслов Корана на русский язык - Эльмир Кулиев)",
     "file_name": "quran.ru.kuliev.sqlite.gz",
     "size_mb": "1.46"
   },
   {
     "id": "ru-gordy",
-    "name": "الترجمة الروسية لمعاني القرآن - غوردي سابلوكوف (Гордий Саблуков)",
+    "name": "الترجمة الروسية لمعاني القرآن - غوردي سابلوكوف (Перевод смыслов Корана на русский язык - Гордий Саблуков)",
     "file_name": "ru-gordy.sqlite.gz",
     "size_mb": "1.47"
   },
   {
     "id": "ru-nuri",
-    "name": "الترجمة الروسية لمعاني القرآن - ماغوميد نوري عثمانوف (Магомед-Нури Османов)",
+    "name": "الترجمة الروسية لمعاني القرآن - ماغوميد نوري عثمانوف (Перевод смыслов Корана на русский язык - Магомед-Нури Османов)",
     "file_name": "ru-nuri.sqlite.gz",
     "size_mb": "1.50"
   },
   {
     "id": "ru-ministry-of-awqaf",
-    "name": "الترجمة الروسية لمعاني القرآن - وزارة الأوقاف المصرية (Министерство вакуфов Египта)",
+    "name": "الترجمة الروسية لمعاني القرآن - وزارة الأوقاف المصرية (Перевод смыслов Корана на русский язык - Министерство вакуфов Египта)",
     "file_name": "ru-ministry-of-awqaf.sqlite.gz",
     "size_mb": "1.89"
   },
   {
     "id": "qc-217-ukrainian",
-    "name": "الترجمة الأوكرانية لمعاني القرآن - د. ميخائيلو يعقوبوفيتش (Михайло Якубович)",
+    "name": "الترجمة الأوكرانية لمعاني القرآن - د. ميخائيلو يعقوبوفيتش (Переклад смислів Корану українською мовою - Михайло Якубович)",
     "file_name": "qc-217-ukrainian.sqlite.gz",
     "size_mb": "1.44"
   },
   {
     "id": "qc-237-bulgarian",
-    "name": "الترجمة البلغارية لمعاني القرآن - تسفتان ثيوفانوف (Цветан Теофанов)",
+    "name": "الترجمة البلغارية لمعاني القرآن - تسفتان ثيوفانوف (Превод на смислите на Корана на български език - Цветан Теофанов)",
     "file_name": "qc-237-bulgarian.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "de-bubenheim",
-    "name": "الترجمة الألمانية لمعاني القرآن - فرانك بوبنهايم وناديم إلياس (Bubenheim & Nadeem)",
+    "name": "الترجمة الألمانية لمعاني القرآن - فرانك بوبنهايم وناديم إلياس (Deutsche Übersetzung der Bedeutungen des Korans - Bubenheim & Nadeem)",
     "file_name": "de-bubenheim.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "qc-208-german",
-    "name": "الترجمة الألمانية لمعاني القرآن - أبو رضا محمد بن أحمد (Abu Reda Muhammad ibn Ahmad)",
+    "name": "الترجمة الألمانية لمعاني القرآن - أبو رضا محمد بن أحمد (Deutsche Übersetzung der Bedeutungen des Korans - Abu Reda Muhammad ibn Ahmad)",
     "file_name": "qc-208-german.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "tr-hamdi",
-    "name": "الترجمة التركية لمعاني القرآن - إلمعلي حميد يازير (Elmalili Hamdi Yazir)",
+    "name": "الترجمة التركية لمعاني القرآن - إلمعلي حميد يازير (Kur'an-ı Kerim'in Türkçe Meali - Elmalili Hamdi Yazir)",
     "file_name": "tr-hamdi.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "quran.tr.diyanet",
-    "name": "الترجمة التركية لمعاني القرآن - رئاسة الشؤون الدينية التركية (Diyanet İşleri)",
+    "name": "الترجمة التركية لمعاني القرآن - رئاسة الشؤون الدينية التركية (Kur'an-ı Kerim'in Türkçe Meali - Diyanet İşleri)",
     "file_name": "quran.tr.diyanet.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "qc-210-turkish",
-    "name": "الترجمة التركية لمعاني القرآن - مركز دار السلام (Dar Al-Salam Center)",
+    "name": "الترجمة التركية لمعاني القرآن - مركز دار السلام (Kur'an-ı Kerim'in Türkçe Meali - Dar Al-Salam Center)",
     "file_name": "qc-210-turkish.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "qc-112-turkish",
-    "name": "الترجمة التركية لمعاني القرآن - شعبان بريتش (Shaban Britch)",
+    "name": "الترجمة التركية لمعاني القرآن - شعبان بريتش (Kur'an-ı Kerim'in Türkçe Meali - Shaban Britch)",
     "file_name": "qc-112-turkish.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "qc-124-turkish",
-    "name": "الترجمة التركية لمعاني القرآن - مسلم شاهين (Muslim Shahin)",
+    "name": "الترجمة التركية لمعاني القرآن - مسلم شاهين (Kur'an-ı Kerim'in Türkçe Meali - Muslim Shahin)",
     "file_name": "qc-124-turkish.sqlite.gz",
     "size_mb": "1.44"
   },
   {
     "id": "maududi-roman-urdu",
-    "name": "الترجمة الأردية لمعاني القرآن - أبو الأعلى المودودي - بالأحرف اللاتينية (Roman Urdu)",
+    "name": "الترجمة الأردية لمعاني القرآن - أبو الأعلى المودودي - بالأحرف اللاتينية (Roman Urdu Translation of the Meanings of the Quran - Abul A'la Maududi)",
     "file_name": "maududi-roman-urdu.sqlite.gz",
     "size_mb": "1.50"
   },
   {
     "id": "ur-al-maududi",
-    "name": "الترجمة الأردية لمعاني القرآن - أبو الأعلى المودودي - تفهيم القرآن (ابو الاعلیٰ مودودی)",
+    "name": "الترجمة الأردية لمعاني القرآن - أبو الأعلى المودودي - تفهيم القرآن (قرآن کریم کا اردو ترجمہ - ابو الاعلیٰ مودودی)",
     "file_name": "ur-al-maududi.sqlite.gz",
     "size_mb": "1.52"
   },
   {
     "id": "bayan-ul-quran",
-    "name": "الترجمة الأردية لمعاني القرآن - بيان القرآن (بیان القرآن)",
+    "name": "الترجمة الأردية لمعاني القرآن - بيان القرآن (قرآن کریم کا اردو ترجمہ - بیان القرآن)",
     "file_name": "bayan-ul-quran.sqlite.gz",
     "size_mb": "1.49"
   },
   {
     "id": "ur-fatah-muhammad-jalandhari",
-    "name": "الترجمة الأردية لمعاني القرآن - فتح محمد جالندري (فتح محمد جالندھری)",
+    "name": "الترجمة الأردية لمعاني القرآن - فتح محمد جالندري (قرآن کریم کا اردو ترجمہ - فتح محمد جالندھری)",
     "file_name": "ur-fatah-muhammad-jalandhari.sqlite.gz",
     "size_mb": "1.47"
   },
   {
     "id": "ur-junagarri",
-    "name": "الترجمة الأردية لمعاني القرآن - محمد جوناجري (محمد جوناگڑھی)",
+    "name": "الترجمة الأردية لمعاني القرآن - محمد جوناجري (قرآن کریم کا اردو ترجمہ - محمد جوناگڑھی)",
     "file_name": "ur-junagarri.sqlite.gz",
     "size_mb": "1.47"
   },
   {
     "id": "tafsir-e-usmani",
-    "name": "الترجمة الأردية لمعاني القرآن - محمود الحسن - تفسير عثماني (تفسیر عثمانی)",
+    "name": "الترجمة الأردية لمعاني القرآن - محمود الحسن - تفسير عثماني (قرآن کریم کا اردو ترجمہ - تفسیر عثمانی)",
     "file_name": "tafsir-e-usmani.sqlite.gz",
     "size_mb": "1.41"
   },
   {
     "id": "maulana-wahid-uddin-khan-urdu",
-    "name": "الترجمة الأردية لمعاني القرآن - مولانا وحيد الدين خان (مولانا وحید الدین خان)",
+    "name": "الترجمة الأردية لمعاني القرآن - مولانا وحيد الدين خان (قرآن کریم کا اردو ترجمہ - مولانا وحید الدین خان)",
     "file_name": "maulana-wahid-uddin-khan-urdu.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "qc-122-hindi",
-    "name": "الترجمة الهندية لمعاني القرآن - مولانا عزيز الحق العمري (मौलाना अज़ीज़ुल हक़ उमरी)",
+    "name": "الترجمة الهندية لمعاني القرآن - مولانا عزيز الحق العمري (क़ुरआन के अर्थों का हिन्दी अनुवाद - मौलाना अज़ीज़ुल हक़ उमरी)",
     "file_name": "qc-122-hindi.sqlite.gz",
     "size_mb": "1.52"
   },
   {
     "id": "qc-118-pashto",
-    "name": "الترجمة البشتوية لمعاني القرآن - زكريا عبد السلام (زکریا عبدالسلام)",
+    "name": "الترجمة البشتوية لمعاني القرآن - زكريا عبد السلام (د قرآن کریم پښتو ژباړه - زکریا عبدالسلام)",
     "file_name": "qc-118-pashto.sqlite.gz",
     "size_mb": "1.49"
   },
   {
     "id": "qc-238-sindhi",
-    "name": "الترجمة السندية لمعاني القرآن - تاج محمود امروتي (تاج محمود امروٽي)",
+    "name": "الترجمة السندية لمعاني القرآن - تاج محمود امروتي (قرآن ڪريم جو سنڌي ترجمو - تاج محمود امروٽي)",
     "file_name": "qc-238-sindhi.sqlite.gz",
     "size_mb": "1.45"
   },
   {
     "id": "bn-sheikh-mujibur-rahman",
-    "name": "الترجمة البنغالية لمعاني القرآن - الشيخ مجيب الرحمن (শাইখ মুজিবুর রহমান)",
+    "name": "الترجمة البنغالية لمعاني القرآن - الشيخ مجيب الرحمن (কুরআনের অর্থের বাংলা অনুবাদ - শাইখ মুজিবুর রহমান)",
     "file_name": "bn-sheikh-mujibur-rahman.sqlite.gz",
     "size_mb": "1.50"
   },
   {
     "id": "bn-taisirul-quran",
-    "name": "الترجمة البنغالية لمعاني القرآن - تيسير القرآن (তাইসিরুল কুরআন)",
+    "name": "الترجمة البنغالية لمعاني القرآن - تيسير القرآن (কুরআনের অর্থের বাংলা অনুবাদ - তাইসিরুল কুরআন)",
     "file_name": "bn-taisirul-quran.sqlite.gz",
     "size_mb": "1.53"
   },
   {
     "id": "bn-rawai-al-bayan",
-    "name": "الترجمة البنغالية لمعاني القرآن - روائع البيان (রাওয়ায়েউল বয়ান)",
+    "name": "الترجمة البنغالية لمعاني القرآن - روائع البيان (কুরআনের অর্থের বাংলা অনুবাদ - রাওয়ায়েউল বয়ান)",
     "file_name": "bn-rawai-al-bayan.sqlite.gz",
     "size_mb": "1.50"
   },
   {
     "id": "fathul-majid-bn",
-    "name": "الترجمة البنغالية لمعاني القرآن - فتح المجيد (ফাতহুল মাজিদ)",
+    "name": "الترجمة البنغالية لمعاني القرآن - فتح المجيد (কুরআনের অর্থের বাংলা অনুবাদ - ফাতহুল মাজিদ)",
     "file_name": "fathul-majid-bn.sqlite.gz",
     "size_mb": "1.50"
   },
   {
     "id": "qc-213-bengali",
-    "name": "الترجمة البنغالية لمعاني القرآن - د. أبو بكر محمد زكريا (ড. আবু বকর মুহাম্মাদ যাকারিয়া)",
+    "name": "الترجمة البنغالية لمعاني القرآن - د. أبو بكر محمد زكريا (কুরআনের অর্থের বাংলা অনুবাদ - ড. আবু বকর মুহাম্মাদ যাকারিয়া)",
     "file_name": "qc-213-bengali.sqlite.gz",
     "size_mb": "1.51"
   },
   {
     "id": "qc-120-assamese",
-    "name": "الترجمة الأسامية لمعاني القرآن - الشيخ رفيق الإسلام حبيب الرحمن (শ্বেখ ৰফিকুল ইছলাম হাবিবুৰ ৰহমান)",
+    "name": "الترجمة الأسامية لمعاني القرآن - الشيخ رفيق الإسلام حبيب الرحمن (কোৰআনৰ অৰ্থৰ অসমীয়া অনুবাদ - শ্বেখ ৰফিকুল ইছলাম হাবিবুৰ ৰহমান)",
     "file_name": "qc-120-assamese.sqlite.gz",
     "size_mb": "1.52"
   },
   {
     "id": "quran.id",
-    "name": "الترجمة الإندونيسية لمعاني القرآن - وزارة الشؤون الدينية الإندونيسية (Indonesian Ministry of Religious Affairs)",
+    "name": "الترجمة الإندونيسية لمعاني القرآن - وزارة الشؤون الدينية الإندونيسية (Terjemahan Al-Quran dalam Bahasa Indonesia - Indonesian Ministry of Religious Affairs)",
     "file_name": "quran.id.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "qc-134-indonesian",
-    "name": "الترجمة الإندونيسية لمعاني القرآن - مجمع الملك فهد لطباعة المصحف الشريف (King Fahad Quran Complex)",
+    "name": "الترجمة الإندونيسية لمعاني القرآن - مجمع الملك فهد لطباعة المصحف الشريف (Terjemahan Al-Quran dalam Bahasa Indonesia - King Fahad Quran Complex)",
     "file_name": "qc-134-indonesian.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "qc-141-indonesian",
-    "name": "الترجمة الإندونيسية لمعاني القرآن - شركة صابق (The Sabiq Company)",
+    "name": "الترجمة الإندونيسية لمعاني القرآن - شركة صابق (Terjemahan Al-Quran dalam Bahasa Indonesia - The Sabiq Company)",
     "file_name": "qc-141-indonesian.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "ms-abdullah",
-    "name": "الترجمة الماليزية لمعاني القرآن - عبد الله محمد بسميه (Abdullah Muhammad Basmeih)",
+    "name": "الترجمة الماليزية لمعاني القرآن - عبد الله محمد بسميه (Terjemahan Al-Quran dalam Bahasa Melayu - Abdullah Muhammad Basmeih)",
     "file_name": "ms-abdullah.sqlite.gz",
     "size_mb": "1.53"
   },
   {
     "id": "fr-hussein-taji",
-    "name": "الترجمة الفارسية لمعاني القرآن - حسين تاجي كلدري (حسین تاجی کلداری)",
+    "name": "الترجمة الفارسية لمعاني القرآن - حسين تاجي كلدري (ترجمه فارسی معانی قرآن کریم - حسین تاجی کلداری)",
     "file_name": "fr-hussein-taji.sqlite.gz",
     "size_mb": "1.47"
   },
   {
     "id": "qc-135-persian",
-    "name": "الترجمة الفارسية لمعاني القرآن - موقع الإسلام هاوس (اسلام هاوس)",
+    "name": "الترجمة الفارسية لمعاني القرآن - موقع الإسلام هاوس (ترجمه فارسی معانی قرآن کریم - اسلام هاوس)",
     "file_name": "qc-135-persian.sqlite.gz",
     "size_mb": "1.53"
   },
   {
     "id": "qc-785-dari",
-    "name": "الترجمة الدارية لمعاني القرآن - المولوي محمد أنور بدخشاني (مولوی سید محمد انور بدخشانی)",
+    "name": "الترجمة الدارية لمعاني القرآن - المولوي محمد أنور بدخشاني (ترجمه دری معانی قرآن کریم - مولوی سید محمد انور بدخشانی)",
     "file_name": "qc-785-dari.sqlite.gz",
     "size_mb": "1.48"
   },
   {
     "id": "qc-143-kurdish",
-    "name": "الترجمة الكردية لمعاني القرآن - محمد صالح باموكي (محمد صالح بامۆکی)",
+    "name": "الترجمة الكردية لمعاني القرآن - محمد صالح باموكي (وەرگێڕانی کوردی ماناکانی قورئانی پیرۆز - محمد صالح بامۆکی)",
     "file_name": "qc-143-kurdish.sqlite.gz",
     "size_mb": "1.52"
   },
   {
     "id": "quran.zh.ma.jain",
-    "name": "الترجمة الصينية لمعاني القرآن - ما جين - الحرف المبسط (马坚)",
+    "name": "الترجمة الصينية لمعاني القرآن - ما جين - الحرف المبسط (古兰经中文译解 - 马坚)",
     "file_name": "quran.zh.ma.jain.sqlite.gz",
     "size_mb": "1.38"
   },
   {
     "id": "qc-109-chinese",
-    "name": "الترجمة الصينية لمعاني القرآن - محمد ماكين (穆罕默德·马金)",
+    "name": "الترجمة الصينية لمعاني القرآن - محمد ماكين (古兰经中文译解 - 穆罕默德·马金)",
     "file_name": "qc-109-chinese.sqlite.gz",
     "size_mb": "1.38"
   },
   {
     "id": "quran.ha.abubakar",
-    "name": "الترجمة الهوسا لمعاني القرآن - أبو بكر محمود جومي (Abubakar Gumi)",
+    "name": "الترجمة الهوسا لمعاني القرآن - أبو بكر محمود جومي (Fassarar ma'anar Alkur'ani a Hausa - Abubakar Gumi)",
     "file_name": "quran.ha.abubakar.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "qc-115-hausa",
-    "name": "الترجمة الهوسا لمعاني القرآن - أبو بكر محمود جومي (Abubakar Mahmood Jummi)",
+    "name": "الترجمة الهوسا لمعاني القرآن - أبو بكر محمود جومي (Fassarar ma'anar Alkur'ani a Hausa - Abubakar Mahmood Jummi)",
     "file_name": "qc-115-hausa.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "qc-125-yoruba",
-    "name": "الترجمة اليوروبا لمعاني القرآن - الشيخ أبو رحيمة ميكائيل أييكيوني (Shaykh Abu Rahimah Mikael Aykyuni)",
+    "name": "الترجمة اليوروبا لمعاني القرآن - الشيخ أبو رحيمة ميكائيل أييكيوني (Ìtumọ̀ Al-Kur'ani ní èdè Yorùbá - Shaykh Abu Rahimah Mikael Aykyuni)",
     "file_name": "qc-125-yoruba.sqlite.gz",
     "size_mb": "1.45"
   },
   {
     "id": "sw-ali-muhsin",
-    "name": "الترجمة السواحيلية لمعاني القرآن - علي محسن البرواني (Ali Muhsin Al-Barwani)",
+    "name": "الترجمة السواحيلية لمعاني القرآن - علي محسن البرواني (Tafsiri ya maana za Qur'ani kwa Kiswahili - Ali Muhsin Al-Barwani)",
     "file_name": "sw-ali-muhsin.sqlite.gz",
     "size_mb": "1.37"
   },
   {
     "id": "qc-231-swahili",
-    "name": "الترجمة السواحيلية لمعاني القرآن - د. عبد الله محمد أبو بكر والشيخ ناصر خميس (Dr. Abdullah Muhammad Abu Bakr and Sheikh Nasir Khamis)",
+    "name": "الترجمة السواحيلية لمعاني القرآن - د. عبد الله محمد أبو بكر والشيخ ناصر خميس (Tafsiri ya maana za Qur'ani kwa Kiswahili - Dr. Abdullah Muhammad Abu Bakr and Sheikh Nasir Khamis)",
     "file_name": "qc-231-swahili.sqlite.gz",
     "size_mb": "1.68"
   },
   {
     "id": "qc-774-kinyarwanda",
-    "name": "الترجمة الكينيارواندية لمعاني القرآن - فريق جمعية المسلمين الروانديين (The Rwanda Muslims Association team)",
+    "name": "الترجمة الكينيارواندية لمعاني القرآن - فريق جمعية المسلمين الروانديين (Ibisobanuro by'inyigisho z'Ikurani mu Kinyarwanda - The Rwanda Muslims Association team)",
     "file_name": "qc-774-kinyarwanda.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "qc-111-oromo",
-    "name": "الترجمة الأورومو لمعاني القرآن - غالي أبابور أباغونا (Ghali Apapur Apaghuna)",
+    "name": "الترجمة الأورومو لمعاني القرآن - غالي أبابور أباغونا (Hiikkaa Hiika Qur'aana Afaan Oromootiin - Ghali Apapur Apaghuna)",
     "file_name": "qc-111-oromo.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "qc-795-bambara",
-    "name": "الترجمة البامبارا لمعاني القرآن - سليمان كانتي (Suliman Kanti)",
+    "name": "الترجمة البامبارا لمعاني القرآن - سليمان كانتي (Alikuraani fɔlisenw ka bayɛlɛmani bamanankan na - Suliman Kanti)",
     "file_name": "qc-795-bambara.sqlite.gz",
     "size_mb": "1.46"
   },
   {
     "id": "qc-796-bambara",
-    "name": "الترجمة البامبارا لمعاني القرآن - بابا مامادي جاني (Baba Mamady Jani)",
+    "name": "الترجمة البامبارا لمعاني القرآن - بابا مامادي جاني (Alikuraani fɔlisenw ka bayɛlɛmani bamanankan na - Baba Mamady Jani)",
     "file_name": "qc-796-bambara.sqlite.gz",
     "size_mb": "1.46"
   },
   {
     "id": "ta-jan-trust",
-    "name": "الترجمة التاميلية لمعاني القرآن - مؤسسة جعان ترست (ஜான் டிரஸ்ட்)",
+    "name": "الترجمة التاميلية لمعاني القرآن - مؤسسة جعان ترست (குர்ஆன் பொருள்களின் தமிழாக்கம் - ஜான் டிரஸ்ட்)",
     "file_name": "ta-jan-trust.sqlite.gz",
     "size_mb": "1.64"
   },
   {
     "id": "qc-229-tamil",
-    "name": "الترجمة التاميلية لمعاني القرآن - الشيخ عمر شريف بن عبد السلام (உமர் ஷரீப்)",
+    "name": "الترجمة التاميلية لمعاني القرآن - الشيخ عمر شريف بن عبد السلام (குர்ஆன் பொருள்களின் தமிழாக்கம் - உமர் ஷரீப்)",
     "file_name": "qc-229-tamil.sqlite.gz",
     "size_mb": "1.59"
   },
   {
     "id": "qc-133-tamil",
-    "name": "الترجمة التاميلية لمعاني القرآن - عبد الحميد بقوي (அப்துல் ஹமீத் பாகவி)",
+    "name": "الترجمة التاميلية لمعاني القرآن - عبد الحميد بقوي (குர்ஆன் பொருள்களின் தமிழாக்கம் - அப்துல் ஹமீத் பாகவி)",
     "file_name": "qc-133-tamil.sqlite.gz",
     "size_mb": "1.68"
   },
   {
     "id": "quran.ml.abdul.hameed",
-    "name": "الترجمة المالايالامية لمعاني القرآن - عبد الحميد وكنهي (അബ്ദുൽ ഹമീദ് മദനി & കുഞ്ഞി മുഹമ്മദ് പറപ്പൂർ)",
+    "name": "الترجمة المالايالامية لمعاني القرآن - عبد الحميد وكنهي (ഖുർആനിന്റെ അർത്ഥങ്ങളുടെ മലയാള പരിഭാഷ - അബ്ദുൽ ഹമീദ് മദനി & കുഞ്ഞി മുഹമ്മദ് പറപ്പൂർ)",
     "file_name": "quran.ml.abdul.hameed.sqlite.gz",
     "size_mb": "1.58"
   },
   {
     "id": "ml-karakunnu",
-    "name": "الترجمة المالايالامية لمعاني القرآن - محمد كركونو وفانيداس إيلايافور (ശൈഖ് മുഹമ്മദ് കാരകുന്ന് & വാണിദാസ് എളയാവൂർ)",
+    "name": "الترجمة المالايالامية لمعاني القرآن - محمد كركونو وفانيداس إيلايافور (ഖുർആനിന്റെ അർത്ഥങ്ങളുടെ മലയാള പരിഭാഷ - ശൈഖ് മുഹമ്മദ് കാരകുന്ന് & വാണിദാസ് എളയാവൂർ)",
     "file_name": "ml-karakunnu.sqlite.gz",
     "size_mb": "1.56"
   },
   {
     "id": "qc-224-malayalam",
-    "name": "الترجمة المالايالامية لمعاني القرآن - عبد الحميد حيدر وكانهي محمد (അബ്ദുൽ ഹമീദ് ഹൈദർ & കാഞ്ഞി മുഹമ്മദ്)",
+    "name": "الترجمة المالايالامية لمعاني القرآن - عبد الحميد حيدر وكانهي محمد (ഖുർആനിന്റെ അർത്ഥങ്ങളുടെ മലയാള പരിഭാഷ - അബ്ദുൽ ഹമീദ് ഹൈദർ & കാഞ്ഞി മുഹമ്മദ്)",
     "file_name": "qc-224-malayalam.sqlite.gz",
     "size_mb": "1.58"
   },
   {
     "id": "qc-227-telugu",
-    "name": "الترجمة التيلوغوية لمعاني القرآن - مولانا عبد الرحيم بن محمد (మౌలానా అబ్దుర్ రహీమ్ బిన్ ముహమ్మద్)",
+    "name": "الترجمة التيلوغوية لمعاني القرآن - مولانا عبد الرحيم بن محمد (ఖుర్ఆన్ అర్థాల తెలుగు అనువాదం - మౌలానా అబ్దుర్ రహీమ్ బిన్ ముహమ్మద్)",
     "file_name": "qc-227-telugu.sqlite.gz",
     "size_mb": "1.58"
   },
   {
     "id": "qc-225-gujarati",
-    "name": "الترجمة الغوجاراتية لمعاني القرآن - رابيلة العمري (રબીલા અલ-ઉમરી)",
+    "name": "الترجمة الغوجاراتية لمعاني القرآن - رابيلة العمري (કુરઆનના અર્થોનો ગુજરાતી અનુવાદ - રબીલા અલ-ઉમરી)",
     "file_name": "qc-225-gujarati.sqlite.gz",
     "size_mb": "1.51"
   },
   {
     "id": "qc-226-marathi",
-    "name": "الترجمة الماراثية لمعاني القرآن - محمد شافعي أنصاري (मुहम्मद शफी अन्सारी)",
+    "name": "الترجمة الماراثية لمعاني القرآن - محمد شافعي أنصاري (कुरआनच्या अर्थांचा मराठी अनुवाद - मुहम्मद शफी अन्सारी)",
     "file_name": "qc-226-marathi.sqlite.gz",
     "size_mb": "1.58"
   },
   {
     "id": "qc-108-nepali",
-    "name": "الترجمة النيبالية لمعاني القرآن - جمعية أهل الحديث المركزية في نيبال (अहले हदीस केन्द्रीय समाज, नेपाल)",
+    "name": "الترجمة النيبالية لمعاني القرآن - جمعية أهل الحديث المركزية في نيبال (कुरआनको अर्थको नेपाली अनुवाद - अहले हदीस केन्द्रीय समाज, नेपाल)",
     "file_name": "qc-108-nepali.sqlite.gz",
     "size_mb": "1.58"
   },
   {
     "id": "qc-228-sinhala",
-    "name": "الترجمة السنهالية لمعاني القرآن - مركز رواد الترجمة (රුවාද් පරිවර්තන මධ්‍යස්ථානය)",
+    "name": "الترجمة السنهالية لمعاني القرآن - مركز رواد الترجمة (කුර්ආන් අර්ථයන්ගේ සිංහල පරිවර්තනය - රුවාද් පරිවර්තන මධ්‍යස්ථානය)",
     "file_name": "qc-228-sinhala.sqlite.gz",
     "size_mb": "1.53"
   },
   {
     "id": "qc-211-tagalog",
-    "name": "الترجمة التاغالوغية لمعاني القرآن - مركز دار السلام (Dar Al-Salam Center)",
+    "name": "الترجمة التاغالوغية لمعاني القرآن - مركز دار السلام (Salin sa Tagalog ng mga kahulugan ng Quran - Dar Al-Salam Center)",
     "file_name": "qc-211-tagalog.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "qc-220-vietnamese",
-    "name": "الترجمة الفيتنامية لمعاني القرآن - مركز رواد الترجمة (Ruwwad Center)",
+    "name": "الترجمة الفيتنامية لمعاني القرآن - مركز رواد الترجمة (Bản dịch ý nghĩa Kinh Qur'an sang tiếng Việt - Ruwwad Center)",
     "file_name": "qc-220-vietnamese.sqlite.gz",
     "size_mb": "1.51"
   },
   {
     "id": "qc-221-vietnamese",
-    "name": "الترجمة الفيتنامية لمعاني القرآن - حسن عبد الكريم (Hasan Abdul-Karim)",
+    "name": "الترجمة الفيتنامية لمعاني القرآن - حسن عبد الكريم (Bản dịch ý nghĩa Kinh Qur'an sang tiếng Việt - Hasan Abdul-Karim)",
     "file_name": "qc-221-vietnamese.sqlite.gz",
     "size_mb": "1.49"
   },
   {
     "id": "ja-ryoichi-mita",
-    "name": "الترجمة اليابانية لمعاني القرآن - ريويتشي ميتا (三田了一)",
+    "name": "الترجمة اليابانية لمعاني القرآن - ريويتشي ميتا (クルアーンの意味の日本語訳 - 三田了一)",
     "file_name": "ja-ryoichi-mita.sqlite.gz",
     "size_mb": "1.46"
   },
   {
     "id": "qc-218-japanese",
-    "name": "الترجمة اليابانية لمعاني القرآن - سعيد ساتو (サイード佐藤)",
+    "name": "الترجمة اليابانية لمعاني القرآن - سعيد ساتو (クルアーンの意味の日本語訳 - サイード佐藤)",
     "file_name": "qc-218-japanese.sqlite.gz",
     "size_mb": "1.54"
   },
   {
     "id": "ko-unknown",
-    "name": "الترجمة الكورية لمعاني القرآن - ترجمة كورية (한국어 역, 역자 미상)",
+    "name": "الترجمة الكورية لمعاني القرآن - ترجمة كورية (꾸란 의미의 한국어 번역 - 역자 미상)",
     "file_name": "ko-unknown.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "qc-219-korean",
-    "name": "الترجمة الكورية لمعاني القرآن - حامد تشوي (하미드 최)",
+    "name": "الترجمة الكورية لمعاني القرآن - حامد تشوي (꾸란 의미의 한국어 번역 - 하미드 최)",
     "file_name": "qc-219-korean.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "hamza-roberto-piccardo",
-    "name": "الترجمة الإيطالية لمعاني القرآن - حمزة روبيرتو بيكاردو (Hamza Roberto Piccardo)",
+    "name": "الترجمة الإيطالية لمعاني القرآن - حمزة روبيرتو بيكاردو (Traduzione italiana dei significati del Corano - Hamza Roberto Piccardo)",
     "file_name": "hamza-roberto-piccardo.sqlite.gz",
     "size_mb": "1.65"
   },
   {
     "id": "qc-209-italian",
-    "name": "الترجمة الإيطالية لمعاني القرآن - عثمان الشريف (Othman al-Sharif)",
+    "name": "الترجمة الإيطالية لمعاني القرآن - عثمان الشريف (Traduzione italiana dei significati del Corano - Othman al-Sharif)",
     "file_name": "qc-209-italian.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "nl_sofian_s._siregar",
-    "name": "الترجمة الهولندية لمعاني القرآن - صوفيان سيريغار (Sofian S. Siregar)",
+    "name": "الترجمة الهولندية لمعاني القرآن - صوفيان سيريغار (Nederlandse vertaling van de betekenissen van de Koran - Sofian S. Siregar)",
     "file_name": "nl_sofian_s._siregar.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "pl-jozef-bielawski",
-    "name": "الترجمة البولندية لمعاني القرآن - يوزف بيالافسكي (Jozef Bielawski)",
+    "name": "الترجمة البولندية لمعاني القرآن - يوزف بيالافسكي (Polskie tłumaczenie znaczeń Koranu - Jozef Bielawski)",
     "file_name": "pl-jozef-bielawski.sqlite.gz",
     "size_mb": "1.41"
   },
   {
     "id": "quran.th.quran.complex",
-    "name": "الترجمة التايلاندية لمعاني القرآن - مجمع الملك فهد لطباعة المصحف الشريف (ศูนย์กษัตริย์ฟะฮัด)",
+    "name": "الترجمة التايلاندية لمعاني القرآن - مجمع الملك فهد لطباعة المصحف الشريف (คำแปลความหมายอัลกุรอานเป็นภาษาไทย - ศูนย์กษัตริย์ฟะฮัด)",
     "file_name": "quran.th.quran.complex.sqlite.gz",
     "size_mb": "1.54"
   },
   {
     "id": "qc-230-thai",
-    "name": "الترجمة التايلاندية لمعاني القرآن - جمعية المعاهد والجامعات (สมาคมสถาบันและมหาวิทยาลัย)",
+    "name": "الترجمة التايلاندية لمعاني القرآن - جمعية المعاهد والجامعات (คำแปลความหมายอัลกุรอานเป็นภาษาไทย - สมาคมสถาบันและมหาวิทยาลัย)",
     "file_name": "qc-230-thai.sqlite.gz",
     "size_mb": "1.55"
   },
   {
     "id": "qc-128-khmer",
-    "name": "الترجمة الخميرية لمعاني القرآن - جمعية تطوير المجتمع المسلم الكمبودي (សមាគមអភិវឌ្ឍន៍សហគមន៍អ៊ីស្លាមកម្ពុជា)",
+    "name": "الترجمة الخميرية لمعاني القرآن - جمعية تطوير المجتمع المسلم الكمبودي (ការបកប្រែអត្ថន័យគម្ពីរអាល់កុរ្យានជាភាសាខ្មែរ - សមាគមអភិវឌ្ឍន៍សហគមន៍អ៊ីស្លាមកម្ពុជា)",
     "file_name": "qc-128-khmer.sqlite.gz",
     "size_mb": "1.59"
   },
   {
     "id": "so-mahmud-abduh",
-    "name": "الترجمة الصومالية لمعاني القرآن - محمود محمد عبده (Mahmud Muhammad Abduh)",
+    "name": "الترجمة الصومالية لمعاني القرآن - محمود محمد عبده (Turjumaadda macnaha Qur'aanka oo af Soomaali ah - Mahmud Muhammad Abduh)",
     "file_name": "so-mahmud-abduh.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "moore-rwwad",
-    "name": "الترجمة المورية لمعاني القرآن - مركز رواد للترجمة (Rowwad Translation Center (Moore))",
+    "name": "الترجمة المورية لمعاني القرآن - مركز رواد للترجمة (Alkuraanã tõndgr sẽn yaa mooré - Rowwad Translation Center)",
     "file_name": "moore-rwwad.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "qc-236-amazigh",
-    "name": "الترجمة الأمازيغية لمعاني القرآن - رمضان آت منصور (Ramdane At Mansour)",
+    "name": "الترجمة الأمازيغية لمعاني القرآن - رمضان آت منصور (Tasuqilt n unamek n Leqran s tmaziɣt - Ramdane At Mansour)",
     "file_name": "qc-236-amazigh.sqlite.gz",
     "size_mb": "1.34"
   },
   {
     "id": "quran.uz.sodik",
-    "name": "الترجمة الأوزبكية لمعاني القرآن - محمد صادق محمد يوسف (Muhammad Sodiq Muhammad Yusuf)",
+    "name": "الترجمة الأوزبكية لمعاني القرآن - محمد صادق محمد يوسف (Qur'on ma'nolarining o'zbekcha tarjimasi - Muhammad Sodiq Muhammad Yusuf)",
     "file_name": "quran.uz.sodik.sqlite.gz",
     "size_mb": "1.38"
   },
   {
     "id": "qc-101-uzbek",
-    "name": "الترجمة الأوزبكية لمعاني القرآن - علاء الدين منصور (Alauddin Mansour)",
+    "name": "الترجمة الأوزبكية لمعاني القرآن - علاء الدين منصور (Qur'on ma'nolarining o'zbekcha tarjimasi - Alauddin Mansour)",
     "file_name": "qc-101-uzbek.sqlite.gz",
     "size_mb": "1.57"
   },
   {
     "id": "qc-222-kazakh",
-    "name": "الترجمة الكازاخية لمعاني القرآن - خليفة ألتاي (Халифа Алтай)",
+    "name": "الترجمة الكازاخية لمعاني القرآن - خليفة ألتاي (Құран мағыналарының қазақша аудармасы - Халифа Алтай)",
     "file_name": "qc-222-kazakh.sqlite.gz",
     "size_mb": "1.46"
   },
   {
     "id": "qc-113-kazakh",
-    "name": "الترجمة الكازاخية لمعاني القرآن - خليفة ألتاي (Халифа Алтай)",
+    "name": "الترجمة الكازاخية لمعاني القرآن - خليفة ألتاي (Құран мағыналарының қазақша аудармасы - Халифа Алтай)",
     "file_name": "qc-113-kazakh.sqlite.gz",
     "size_mb": "1.48"
   },
   {
     "id": "az-alikhan",
-    "name": "الترجمة الأذربيجانية لمعاني القرآن - علي خان موساييف (Alikhan Musayev)",
+    "name": "الترجمة الأذربيجانية لمعاني القرآن - علي خان موساييف (Qur'anın mənalarının Azərbaycan dilinə tərcüməsi - Alikhan Musayev)",
     "file_name": "az-alikhan.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "az-unknown",
-    "name": "الترجمة الأذربيجانية لمعاني القرآن - ترجمة أذربيجانية (Azərbaycanca tərcümə)",
+    "name": "الترجمة الأذربيجانية لمعاني القرآن - ترجمة أذربيجانية (Qur'anın mənalarının Azərbaycan dilinə tərcüməsi - Azərbaycanca tərcümə)",
     "file_name": "az-unknown.sqlite.gz",
     "size_mb": "1.55"
   },
   {
     "id": "tt-unknow",
-    "name": "الترجمة التتارية لمعاني القرآن - ترجمة تتارية (Якуб ибн Нугман)",
+    "name": "الترجمة التتارية لمعاني القرآن - ترجمة تتارية (Коръән мәгънәләренең татарча тәрҗемәсе - Якуб ибн Нугман)",
     "file_name": "tt-unknow.sqlite.gz",
     "size_mb": "1.62"
   },
   {
     "id": "tg-ayati",
-    "name": "الترجمة الطاجيكية لمعاني القرآن - عبد المحمد آياتي (Абдулмуҳаммад Оятӣ)",
+    "name": "الترجمة الطاجيكية لمعاني القرآن - عبد المحمد آياتي (Тарҷумаи тоҷикии маъноҳои Қуръон - Абдулмуҳаммад Оятӣ)",
     "file_name": "tg-ayati.sqlite.gz",
     "size_mb": "1.44"
   },
   {
     "id": "qc-139-tajik",
-    "name": "الترجمة الطاجيكية لمعاني القرآن - خواجه ميروف وخواجه مير (Хоҷа Миров ва Хоҷа Мир)",
+    "name": "الترجمة الطاجيكية لمعاني القرآن - خواجه ميروف وخواجه مير (Тарҷумаи тоҷикии маъноҳои Қуръон - Хоҷа Миров ва Хоҷа Мир)",
     "file_name": "qc-139-tajik.sqlite.gz",
     "size_mb": "1.61"
   },
   {
     "id": "qc-223-tajik",
-    "name": "الترجمة الطاجيكية لمعاني القرآن - مركز رواد الترجمة (Маркази Ровад)",
+    "name": "الترجمة الطاجيكية لمعاني القرآن - مركز رواد الترجمة (Тарҷумаи тоҷикии маъноҳои Қуръон - Маркази Ровад)",
     "file_name": "qc-223-tajik.sqlite.gz",
     "size_mb": "1.54"
   },
   {
     "id": "ug-saleh",
-    "name": "الترجمة الأويغورية لمعاني القرآن - محمد صالح (محمد صالح)",
+    "name": "الترجمة الأويغورية لمعاني القرآن - محمد صالح (قۇرئان مەنىلىرىنىڭ ئۇيغۇرچە تەرجىمىسى - محمد صالح)",
     "file_name": "ug-saleh.sqlite.gz",
     "size_mb": "1.56"
   },
   {
     "id": "quran.al.ahmeti",
-    "name": "الترجمة الألبانية لمعاني القرآن - أحمدي (Sherif Ahmeti)",
+    "name": "الترجمة الألبانية لمعاني القرآن - أحمدي (Përkthim shqip i kuptimeve të Kur'anit - Sherif Ahmeti)",
     "file_name": "quran.al.ahmeti.sqlite.gz",
     "size_mb": "1.44"
   },
   {
     "id": "sq-unknown",
-    "name": "الترجمة الألبانية لمعاني القرآن - ترجمة ألبانية (Përkthim shqip)",
+    "name": "الترجمة الألبانية لمعاني القرآن - ترجمة ألبانية (Përkthim shqip i kuptimeve të Kur'anit - Përkthim shqip)",
     "file_name": "sq-unknown.sqlite.gz",
     "size_mb": "1.44"
   },
   {
     "id": "al-hasan-efendi",
-    "name": "الترجمة الألبانية لمعاني القرآن - حسن أفندي ناهي (Hasan Efendi Nahi)",
+    "name": "الترجمة الألبانية لمعاني القرآن - حسن أفندي ناهي (Përkthim shqip i kuptimeve të Kur'anit - Hasan Efendi Nahi)",
     "file_name": "al-hasan-efendi.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "bs-unknown",
-    "name": "الترجمة البوسنية لمعاني القرآن - محمد مهانوفيتش (Muhamed Mehanovic)",
+    "name": "الترجمة البوسنية لمعاني القرآن - محمد مهانوفيتش (Bosanski prijevod značenja Kur'ana - Muhamed Mehanovic)",
     "file_name": "bs-unknown.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "qc-214-bosnian",
-    "name": "الترجمة البوسنية لمعاني القرآن - مركز دار السلام (Dar Al-Salam Center)",
+    "name": "الترجمة البوسنية لمعاني القرآن - مركز دار السلام (Bosanski prijevod značenja Kur'ana - Dar Al-Salam Center)",
     "file_name": "qc-214-bosnian.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "qc-126-bosnian",
-    "name": "الترجمة البوسنية لمعاني القرآن - بسييم كوركوت (Besim Korkut)",
+    "name": "الترجمة البوسنية لمعاني القرآن - بسييم كوركوت (Bosanski prijevod značenja Kur'ana - Besim Korkut)",
     "file_name": "qc-126-bosnian.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "chechen-translation",
-    "name": "الترجمة الشيشانية لمعاني القرآن - ماغوميد ماغوميدوف (Магомед Магомедов)",
+    "name": "الترجمة الشيشانية لمعاني القرآن - ماغوميد ماغوميدوف (Къуръанан маьӀнийн нохчийн тайжма - Магомед Магомедов)",
     "file_name": "chechen-translation.sqlite.gz",
     "size_mb": "1.48"
   },
   {
     "id": "cs-unknown",
-    "name": "الترجمة التشيكية لمعاني القرآن - ترجمة تشيكية (Český překlad)",
+    "name": "الترجمة التشيكية لمعاني القرآن - ترجمة تشيكية (Český překlad významů Koránu - Český překlad)",
     "file_name": "cs-unknown.sqlite.gz",
     "size_mb": "1.42"
   },
   {
     "id": "sv-knut",
-    "name": "الترجمة السويدية لمعاني القرآن - كنوت بيرنستروم (Knut Bernstrom)",
+    "name": "الترجمة السويدية لمعاني القرآن - كنوت بيرنستروم (Svensk översättning av Koranens betydelser - Knut Bernstrom)",
     "file_name": "sv-knut.sqlite.gz",
     "size_mb": "1.47"
   },
   {
     "id": "no-unknown",
-    "name": "الترجمة النرويجية لمعاني القرآن - ترجمة نرويجية (Norsk oversettelse)",
+    "name": "الترجمة النرويجية لمعاني القرآن - ترجمة نرويجية (Norsk oversettelse av betydningen av Koranen - Norsk oversettelse)",
     "file_name": "no-unknown.sqlite.gz",
     "size_mb": "1.37"
   },
   {
     "id": "fi-unknown",
-    "name": "الترجمة الفنلندية لمعاني القرآن - ترجمة فنلندية (Suomenkielinen käännös)",
+    "name": "الترجمة الفنلندية لمعاني القرآن - ترجمة فنلندية (Koraanin merkitysten suomenkielinen käännös - Suomenkielinen käännös)",
     "file_name": "fi-unknown.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "ro-grigore",
-    "name": "الترجمة الرومانية لمعاني القرآن - غريغوري (George Grigore)",
+    "name": "الترجمة الرومانية لمعاني القرآن - غريغوري (Traducerea românească a sensurilor Coranului - George Grigore)",
     "file_name": "ro-grigore.sqlite.gz",
     "size_mb": "1.39"
   },
   {
     "id": "qc-782-romanian",
-    "name": "الترجمة الرومانية لمعاني القرآن - الرابطة الإسلامية والثقافية (Islamic and Cultural League)",
+    "name": "الترجمة الرومانية لمعاني القرآن - الرابطة الإسلامية والثقافية (Traducerea românească a sensurilor Coranului - Islamic and Cultural League)",
     "file_name": "qc-782-romanian.sqlite.gz",
     "size_mb": "1.43"
   },
   {
     "id": "am-sadiq",
-    "name": "الترجمة الأمهرية لمعاني القرآن - صادق وصاني (ሳዲቅ & ሳኒ ሐቢት)",
+    "name": "الترجمة الأمهرية لمعاني القرآن - صادق وصاني (የቁርኣን ትርጉም በአማርኛ - ሳዲቅ & ሳኒ ሐቢት)",
     "file_name": "am-sadiq.sqlite.gz",
     "size_mb": "1.45"
   },
   {
     "id": "qoran-imqaddes",
-    "name": "الترجمة المالطية لمعاني القرآن - القرآن المقدس (Il-Qoran Imqaddes)",
+    "name": "الترجمة المالطية لمعاني القرآن - القرآن المقدس (Traduzzjoni Maltija tat-tifsir tal-Qoran - Il-Qoran Imqaddes)",
     "file_name": "qoran-imqaddes.sqlite.gz",
     "size_mb": "1.46"
   },
   {
     "id": "qc-233-hebrew",
-    "name": "الترجمة العبرية لمعاني القرآن - مركز دار السلام (מרכז דאר א-סלאם)",
+    "name": "الترجمة العبرية لمعاني القرآن - مركز دار السلام (תרגום עברי למשמעויות הקוראן - מרכז דאר א-סלאם)",
     "file_name": "qc-233-hebrew.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "mrn-unknown",
-    "name": "الترجمة الماراناوية لمعاني القرآن - ترجمة ماراناوية (Maranao a Tarjoma)",
+    "name": "الترجمة الماراناوية لمعاني القرآن - ترجمة ماراناوية (Tarjoma a Maranao ko Quran - Maranao a Tarjoma)",
     "file_name": "mrn-unknown.sqlite.gz",
     "size_mb": "1.40"
   },
   {
     "id": "qc-798-yau",
-    "name": "الترجمة الياؤو لمعاني القرآن - عبد الحميد سيليكا (Abdul Hamid Silika)",
+    "name": "الترجمة الياؤو لمعاني القرآن - عبد الحميد سيليكا (Kur'aana jaŋgoo - Abdul Hamid Silika)",
     "file_name": "qc-798-yau.sqlite.gz",
     "size_mb": "1.46"
   },
   {
     "id": "ml-shaikh-aboobakr-ibrahim-ali",
-    "name": "الترجمة الديفهية لمعاني القرآن - أبو بكر إبراهيم علي (އަބޫބަކްރު އިބްރާހީމް ޢަލީ)",
+    "name": "الترجمة الديفهية لمعاني القرآن - أبو بكر إبراهيم علي (ޤުރްއާން މާނަފުޅުގެ ދިވެހި ތަރުޖަމާ - އަބޫބަކްރު އިބްރާހީމް ޢަލީ)",
     "file_name": "ml-shaikh-aboobakr-ibrahim-ali.sqlite.gz",
     "size_mb": "1.91"
   },
   {
     "id": "dv-unknow",
-    "name": "الترجمة الديفهية لمعاني القرآن - مكتب رئيس جزر المالديف (ރައީސުލްޖުމްހޫރިއްޔާގެ އޮފީސް)",
+    "name": "الترجمة الديفهية لمعاني القرآن - مكتب رئيس جزر المالديف (ޤުރްއާން މާނަފުޅުގެ ދިވެހި ތަރުޖަމާ - ރައީސުލްޖުމްހޫރިއްޔާގެ އޮފީސް)",
     "file_name": "dv-unknow.sqlite.gz",
     "size_mb": "1.56"
   }
