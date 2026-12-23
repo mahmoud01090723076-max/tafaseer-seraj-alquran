@@ -984,6 +984,12 @@
     "size_mb": "1.43"
   },
   {
+    "id": "qc-136-french",
+    "name": "الترجمة الفرنسية لمعاني القرآن - مؤسسة المنتدى الإسلامي (Montada Islamic Foundation)",
+    "file_name": "qc-136-french.sqlite.gz",
+    "size_mb": "1.45"
+  },
+  {
     "id": "es-isa-garcia",
     "name": "الترجمة الإسبانية لمعاني القرآن - الشيخ عيسى غارسيا (Sheikh Isa Garcia)",
     "file_name": "es-isa-garcia.sqlite.gz",
@@ -996,10 +1002,28 @@
     "size_mb": "1.38"
   },
   {
+    "id": "qc-140-spanish",
+    "name": "الترجمة الإسبانية لمعاني القرآن - مؤسسة المنتدى الإسلامي (Montada Islamic Foundation)",
+    "file_name": "qc-140-spanish.sqlite.gz",
+    "size_mb": "1.47"
+  },
+  {
+    "id": "qc-199-spanish",
+    "name": "الترجمة الإسبانية لمعاني القرآن - مركز نور الدولي (Noor International Center)",
+    "file_name": "qc-199-spanish.sqlite.gz",
+    "size_mb": "1.47"
+  },
+  {
     "id": "quran,pt.samir",
     "name": "الترجمة البرتغالية لمعاني القرآن - سمير (Samir)",
     "file_name": "quran,pt.samir.sqlite.gz",
     "size_mb": "1.41"
+  },
+  {
+    "id": "qc-103-portuguese",
+    "name": "الترجمة البرتغالية لمعاني القرآن - حلمي نصر (Helmi Nasr)",
+    "file_name": "qc-103-portuguese.sqlite.gz",
+    "size_mb": "1.39"
   },
   {
     "id": "ru-abu-adel",
@@ -1032,10 +1056,28 @@
     "size_mb": "1.89"
   },
   {
+    "id": "qc-217-ukrainian",
+    "name": "الترجمة الأوكرانية لمعاني القرآن - د. ميخائيلو يعقوبوفيتش (Dr. Mikhailo Yaqubovic)",
+    "file_name": "qc-217-ukrainian.sqlite.gz",
+    "size_mb": "1.44"
+  },
+  {
+    "id": "qc-237-bulgarian",
+    "name": "الترجمة البلغارية لمعاني القرآن - تسفتان ثيوفانوف (Tzvetan Theophanov)",
+    "file_name": "qc-237-bulgarian.sqlite.gz",
+    "size_mb": "1.42"
+  },
+  {
     "id": "de-bubenheim",
     "name": "الترجمة الألمانية لمعاني القرآن - فرانك بوبنهايم وناديم إلياس (Bubenheim & Nadeem)",
     "file_name": "de-bubenheim.sqlite.gz",
     "size_mb": "1.42"
+  },
+  {
+    "id": "qc-208-german",
+    "name": "الترجمة الألمانية لمعاني القرآن - أبو رضا محمد بن أحمد (Abu Reda Muhammad ibn Ahmad)",
+    "file_name": "qc-208-german.sqlite.gz",
+    "size_mb": "1.43"
   },
   {
     "id": "tr-hamdi",
@@ -1048,6 +1090,24 @@
     "name": "الترجمة التركية لمعاني القرآن - رئاسة الشؤون الدينية التركية (Diyanet)",
     "file_name": "quran.tr.diyanet.sqlite.gz",
     "size_mb": "1.43"
+  },
+  {
+    "id": "qc-210-turkish",
+    "name": "الترجمة التركية لمعاني القرآن - مركز دار السلام (Dar Al-Salam Center)",
+    "file_name": "qc-210-turkish.sqlite.gz",
+    "size_mb": "1.42"
+  },
+  {
+    "id": "qc-112-turkish",
+    "name": "الترجمة التركية لمعاني القرآن - شعبان بريتش (Shaban Britch)",
+    "file_name": "qc-112-turkish.sqlite.gz",
+    "size_mb": "1.40"
+  },
+  {
+    "id": "qc-124-turkish",
+    "name": "الترجمة التركية لمعاني القرآن - مسلم شاهين (Muslim Shahin)",
+    "file_name": "qc-124-turkish.sqlite.gz",
+    "size_mb": "1.44"
   },
   {
     "id": "maududi-roman-urdu",
@@ -1092,6 +1152,24 @@
     "size_mb": "1.43"
   },
   {
+    "id": "qc-122-hindi",
+    "name": "الترجمة الهندية لمعاني القرآن - مولانا عزيز الحق العمري (Maulana Azizul Haque al-Umari)",
+    "file_name": "qc-122-hindi.sqlite.gz",
+    "size_mb": "1.52"
+  },
+  {
+    "id": "qc-118-pashto",
+    "name": "الترجمة البشتوية لمعاني القرآن - زكريا عبد السلام (Zakaria Abulsalam)",
+    "file_name": "qc-118-pashto.sqlite.gz",
+    "size_mb": "1.49"
+  },
+  {
+    "id": "qc-238-sindhi",
+    "name": "الترجمة السندية لمعاني القرآن - تاج محمود امروتي (Taj Mehmood Amroti)",
+    "file_name": "qc-238-sindhi.sqlite.gz",
+    "size_mb": "1.45"
+  },
+  {
     "id": "bn-sheikh-mujibur-rahman",
     "name": "الترجمة البنغالية لمعاني القرآن - الشيخ مجيب الرحمن (Sheikh Mujibur Rahman)",
     "file_name": "bn-sheikh-mujibur-rahman.sqlite.gz",
@@ -1116,10 +1194,40 @@
     "size_mb": "1.50"
   },
   {
+    "id": "qc-213-bengali",
+    "name": "الترجمة البنغالية لمعاني القرآن - د. أبو بكر محمد زكريا (Dr. Abu Bakr Muhammad Zakaria)",
+    "file_name": "qc-213-bengali.sqlite.gz",
+    "size_mb": "1.51"
+  },
+  {
+    "id": "qc-120-assamese",
+    "name": "الترجمة الأسامية لمعاني القرآن - الشيخ رفيق الإسلام حبيب الرحمن (Shaykh Rafeequl Islam Habibur-Rahman)",
+    "file_name": "qc-120-assamese.sqlite.gz",
+    "size_mb": "1.52"
+  },
+  {
     "id": "quran.id",
     "name": "الترجمة الإندونيسية لمعاني القرآن - وزارة الشؤون الدينية الإندونيسية (Indonesian Ministry of Religious Affairs)",
     "file_name": "quran.id.sqlite.gz",
     "size_mb": "1.42"
+  },
+  {
+    "id": "qc-134-indonesian",
+    "name": "الترجمة الإندونيسية لمعاني القرآن - مجمع الملك فهد لطباعة المصحف الشريف (King Fahad Quran Complex)",
+    "file_name": "qc-134-indonesian.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
+    "id": "qc-141-indonesian",
+    "name": "الترجمة الإندونيسية لمعاني القرآن - شركة صابق (The Sabiq Company)",
+    "file_name": "qc-141-indonesian.sqlite.gz",
+    "size_mb": "1.42"
+  },
+  {
+    "id": "ms-abdullah",
+    "name": "الترجمة الماليزية لمعاني القرآن - عبد الله محمد بسميه (Abdullah Muhammad Basmeih)",
+    "file_name": "ms-abdullah.sqlite.gz",
+    "size_mb": "1.53"
   },
   {
     "id": "fr-hussein-taji",
@@ -1128,9 +1236,33 @@
     "size_mb": "1.47"
   },
   {
+    "id": "qc-135-persian",
+    "name": "الترجمة الفارسية لمعاني القرآن - موقع الإسلام هاوس (IslamHouse.com)",
+    "file_name": "qc-135-persian.sqlite.gz",
+    "size_mb": "1.53"
+  },
+  {
+    "id": "qc-785-dari",
+    "name": "الترجمة الدارية لمعاني القرآن - المولوي محمد أنور بدخشاني (Mawlawi Muhammad Anwar Badkhashani)",
+    "file_name": "qc-785-dari.sqlite.gz",
+    "size_mb": "1.48"
+  },
+  {
+    "id": "qc-143-kurdish",
+    "name": "الترجمة الكردية لمعاني القرآن - محمد صالح باموكي (Muhammad Saleh Bamoki)",
+    "file_name": "qc-143-kurdish.sqlite.gz",
+    "size_mb": "1.52"
+  },
+  {
     "id": "quran.zh.ma.jain",
     "name": "الترجمة الصينية لمعاني القرآن - ما جين - الحرف المبسط (Ma Jain, Simplified)",
     "file_name": "quran.zh.ma.jain.sqlite.gz",
+    "size_mb": "1.38"
+  },
+  {
+    "id": "qc-109-chinese",
+    "name": "الترجمة الصينية لمعاني القرآن - محمد ماكين (Muhammad Makin)",
+    "file_name": "qc-109-chinese.sqlite.gz",
     "size_mb": "1.38"
   },
   {
@@ -1140,16 +1272,70 @@
     "size_mb": "1.39"
   },
   {
+    "id": "qc-115-hausa",
+    "name": "الترجمة الهوسا لمعاني القرآن - أبو بكر محمود جومي (Abubakar Mahmood Jummi)",
+    "file_name": "qc-115-hausa.sqlite.gz",
+    "size_mb": "1.40"
+  },
+  {
+    "id": "qc-125-yoruba",
+    "name": "الترجمة اليوروبا لمعاني القرآن - الشيخ أبو رحيمة ميكائيل أييكيوني (Shaykh Abu Rahimah Mikael Aykyuni)",
+    "file_name": "qc-125-yoruba.sqlite.gz",
+    "size_mb": "1.45"
+  },
+  {
     "id": "sw-ali-muhsin",
     "name": "الترجمة السواحيلية لمعاني القرآن - علي محسن البرواني (Ali Muhsin Al-Barwani)",
     "file_name": "sw-ali-muhsin.sqlite.gz",
     "size_mb": "1.37"
   },
   {
+    "id": "qc-231-swahili",
+    "name": "الترجمة السواحيلية لمعاني القرآن - د. عبد الله محمد أبو بكر والشيخ ناصر خميس (Dr. Abdullah Muhammad Abu Bakr and Sheikh Nasir Khamis)",
+    "file_name": "qc-231-swahili.sqlite.gz",
+    "size_mb": "1.68"
+  },
+  {
+    "id": "qc-774-kinyarwanda",
+    "name": "الترجمة الكينيارواندية لمعاني القرآن - فريق جمعية المسلمين الروانديين (The Rwanda Muslims Association team)",
+    "file_name": "qc-774-kinyarwanda.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
+    "id": "qc-111-oromo",
+    "name": "الترجمة الأورومو لمعاني القرآن - غالي أبابور أباغونا (Ghali Apapur Apaghuna)",
+    "file_name": "qc-111-oromo.sqlite.gz",
+    "size_mb": "1.40"
+  },
+  {
+    "id": "qc-795-bambara",
+    "name": "الترجمة البامبارا لمعاني القرآن - سليمان كانتي (Suliman Kanti)",
+    "file_name": "qc-795-bambara.sqlite.gz",
+    "size_mb": "1.46"
+  },
+  {
+    "id": "qc-796-bambara",
+    "name": "الترجمة البامبارا لمعاني القرآن - بابا مامادي جاني (Baba Mamady Jani)",
+    "file_name": "qc-796-bambara.sqlite.gz",
+    "size_mb": "1.46"
+  },
+  {
     "id": "ta-jan-trust",
     "name": "الترجمة التاميلية لمعاني القرآن - مؤسسة جعان ترست (Jaan Trust Foundation)",
     "file_name": "ta-jan-trust.sqlite.gz",
     "size_mb": "1.64"
+  },
+  {
+    "id": "qc-229-tamil",
+    "name": "الترجمة التاميلية لمعاني القرآن - الشيخ عمر شريف بن عبد السلام (Sheikh Omar Sharif bin Abdul Salam)",
+    "file_name": "qc-229-tamil.sqlite.gz",
+    "size_mb": "1.59"
+  },
+  {
+    "id": "qc-133-tamil",
+    "name": "الترجمة التاميلية لمعاني القرآن - عبد الحميد بقوي (Abdul Hameed Baqavi)",
+    "file_name": "qc-133-tamil.sqlite.gz",
+    "size_mb": "1.68"
   },
   {
     "id": "quran.ml.abdul.hameed",
@@ -1164,10 +1350,70 @@
     "size_mb": "1.56"
   },
   {
+    "id": "qc-224-malayalam",
+    "name": "الترجمة المالايالامية لمعاني القرآن - عبد الحميد حيدر وكانهي محمد (Abdul-Hamid Haidar & Kanhi Muhammad)",
+    "file_name": "qc-224-malayalam.sqlite.gz",
+    "size_mb": "1.58"
+  },
+  {
+    "id": "qc-227-telugu",
+    "name": "الترجمة التيلوغوية لمعاني القرآن - مولانا عبد الرحيم بن محمد (Maulana Abder-Rahim ibn Muhammad)",
+    "file_name": "qc-227-telugu.sqlite.gz",
+    "size_mb": "1.58"
+  },
+  {
+    "id": "qc-225-gujarati",
+    "name": "الترجمة الغوجاراتية لمعاني القرآن - رابيلة العمري (Rabila Al-Umry)",
+    "file_name": "qc-225-gujarati.sqlite.gz",
+    "size_mb": "1.51"
+  },
+  {
+    "id": "qc-226-marathi",
+    "name": "الترجمة الماراثية لمعاني القرآن - محمد شافعي أنصاري (Muhammad Shafi'i Ansari)",
+    "file_name": "qc-226-marathi.sqlite.gz",
+    "size_mb": "1.58"
+  },
+  {
+    "id": "qc-108-nepali",
+    "name": "الترجمة النيبالية لمعاني القرآن - جمعية أهل الحديث المركزية في نيبال (Ahl Al-Hadith Central Society of Nepal)",
+    "file_name": "qc-108-nepali.sqlite.gz",
+    "size_mb": "1.58"
+  },
+  {
+    "id": "qc-228-sinhala",
+    "name": "الترجمة السنهالية لمعاني القرآن - مركز رواد الترجمة (Ruwwad Center)",
+    "file_name": "qc-228-sinhala.sqlite.gz",
+    "size_mb": "1.53"
+  },
+  {
+    "id": "qc-211-tagalog",
+    "name": "الترجمة التاغالوغية لمعاني القرآن - مركز دار السلام (Dar Al-Salam Center)",
+    "file_name": "qc-211-tagalog.sqlite.gz",
+    "size_mb": "1.39"
+  },
+  {
+    "id": "qc-220-vietnamese",
+    "name": "الترجمة الفيتنامية لمعاني القرآن - مركز رواد الترجمة (Ruwwad Center)",
+    "file_name": "qc-220-vietnamese.sqlite.gz",
+    "size_mb": "1.51"
+  },
+  {
+    "id": "qc-221-vietnamese",
+    "name": "الترجمة الفيتنامية لمعاني القرآن - حسن عبد الكريم (Hasan Abdul-Karim)",
+    "file_name": "qc-221-vietnamese.sqlite.gz",
+    "size_mb": "1.49"
+  },
+  {
     "id": "ja-ryoichi-mita",
     "name": "الترجمة اليابانية لمعاني القرآن - ريويتشي ميتا (Ryoichi Mita)",
     "file_name": "ja-ryoichi-mita.sqlite.gz",
     "size_mb": "1.46"
+  },
+  {
+    "id": "qc-218-japanese",
+    "name": "الترجمة اليابانية لمعاني القرآن - سعيد ساتو (Saeed Sato)",
+    "file_name": "qc-218-japanese.sqlite.gz",
+    "size_mb": "1.54"
   },
   {
     "id": "ko-unknown",
@@ -1176,10 +1422,22 @@
     "size_mb": "1.43"
   },
   {
+    "id": "qc-219-korean",
+    "name": "الترجمة الكورية لمعاني القرآن - حامد تشوي (Hamed Choi)",
+    "file_name": "qc-219-korean.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
     "id": "hamza-roberto-piccardo",
     "name": "الترجمة الإيطالية لمعاني القرآن - حمزة روبيرتو بيكاردو (Hamza Roberto Piccardo)",
     "file_name": "hamza-roberto-piccardo.sqlite.gz",
     "size_mb": "1.65"
+  },
+  {
+    "id": "qc-209-italian",
+    "name": "الترجمة الإيطالية لمعاني القرآن - عثمان الشريف (Othman al-Sharif)",
+    "file_name": "qc-209-italian.sqlite.gz",
+    "size_mb": "1.40"
   },
   {
     "id": "nl_sofian_s._siregar",
@@ -1200,6 +1458,18 @@
     "size_mb": "1.54"
   },
   {
+    "id": "qc-230-thai",
+    "name": "الترجمة التايلاندية لمعاني القرآن - جمعية المعاهد والجامعات (Society of Institutes and Universities)",
+    "file_name": "qc-230-thai.sqlite.gz",
+    "size_mb": "1.55"
+  },
+  {
+    "id": "qc-128-khmer",
+    "name": "الترجمة الخميرية لمعاني القرآن - جمعية تطوير المجتمع المسلم الكمبودي (Cambodian Muslim Community Development)",
+    "file_name": "qc-128-khmer.sqlite.gz",
+    "size_mb": "1.59"
+  },
+  {
     "id": "so-mahmud-abduh",
     "name": "الترجمة الصومالية لمعاني القرآن - محمود محمد عبده (Mahmud Muhammad Abduh)",
     "file_name": "so-mahmud-abduh.sqlite.gz",
@@ -1212,16 +1482,46 @@
     "size_mb": "1.40"
   },
   {
+    "id": "qc-236-amazigh",
+    "name": "الترجمة الأمازيغية لمعاني القرآن - رمضان آت منصور (Ramdane At Mansour)",
+    "file_name": "qc-236-amazigh.sqlite.gz",
+    "size_mb": "1.34"
+  },
+  {
     "id": "quran.uz.sodik",
     "name": "الترجمة الأوزبكية لمعاني القرآن - محمد صادق محمد يوسف (Muhammad Sodiq Muhammad Yusuf)",
     "file_name": "quran.uz.sodik.sqlite.gz",
     "size_mb": "1.38"
   },
   {
+    "id": "qc-101-uzbek",
+    "name": "الترجمة الأوزبكية لمعاني القرآن - علاء الدين منصور (Alauddin Mansour)",
+    "file_name": "qc-101-uzbek.sqlite.gz",
+    "size_mb": "1.57"
+  },
+  {
+    "id": "qc-222-kazakh",
+    "name": "الترجمة الكازاخية لمعاني القرآن - خليفة ألتاي (Khalifa Altay)",
+    "file_name": "qc-222-kazakh.sqlite.gz",
+    "size_mb": "1.46"
+  },
+  {
+    "id": "qc-113-kazakh",
+    "name": "الترجمة الكازاخية لمعاني القرآن - خليفة ألتاي (Khalifah Altai)",
+    "file_name": "qc-113-kazakh.sqlite.gz",
+    "size_mb": "1.48"
+  },
+  {
     "id": "az-alikhan",
     "name": "الترجمة الأذربيجانية لمعاني القرآن - علي خان موساييف (Alikhan Musayev)",
     "file_name": "az-alikhan.sqlite.gz",
     "size_mb": "1.43"
+  },
+  {
+    "id": "az-unknown",
+    "name": "الترجمة الأذربيجانية لمعاني القرآن - ترجمة أذربيجانية (Azerbaijani)",
+    "file_name": "az-unknown.sqlite.gz",
+    "size_mb": "1.55"
   },
   {
     "id": "tt-unknow",
@@ -1234,6 +1534,18 @@
     "name": "الترجمة الطاجيكية لمعاني القرآن - عبد المحمد آياتي (Abdol Mohammad Ayati)",
     "file_name": "tg-ayati.sqlite.gz",
     "size_mb": "1.44"
+  },
+  {
+    "id": "qc-139-tajik",
+    "name": "الترجمة الطاجيكية لمعاني القرآن - خواجه ميروف وخواجه مير (Khawaja Mirof & Khawaja Mir)",
+    "file_name": "qc-139-tajik.sqlite.gz",
+    "size_mb": "1.61"
+  },
+  {
+    "id": "qc-223-tajik",
+    "name": "الترجمة الطاجيكية لمعاني القرآن - مركز رواد الترجمة (Pioneers of Translation Center)",
+    "file_name": "qc-223-tajik.sqlite.gz",
+    "size_mb": "1.54"
   },
   {
     "id": "ug-saleh",
@@ -1264,6 +1576,18 @@
     "name": "الترجمة البوسنية لمعاني القرآن - محمد مهانوفيتش (Muhamed Mehanovic)",
     "file_name": "bs-unknown.sqlite.gz",
     "size_mb": "1.40"
+  },
+  {
+    "id": "qc-214-bosnian",
+    "name": "الترجمة البوسنية لمعاني القرآن - مركز دار السلام (Dar Al-Salam Center)",
+    "file_name": "qc-214-bosnian.sqlite.gz",
+    "size_mb": "1.40"
+  },
+  {
+    "id": "qc-126-bosnian",
+    "name": "الترجمة البوسنية لمعاني القرآن - بسييم كوركوت (Besim Korkut)",
+    "file_name": "qc-126-bosnian.sqlite.gz",
+    "size_mb": "1.39"
   },
   {
     "id": "chechen-translation",
@@ -1302,6 +1626,12 @@
     "size_mb": "1.39"
   },
   {
+    "id": "qc-782-romanian",
+    "name": "الترجمة الرومانية لمعاني القرآن - الرابطة الإسلامية والثقافية (Islamic and Cultural League)",
+    "file_name": "qc-782-romanian.sqlite.gz",
+    "size_mb": "1.43"
+  },
+  {
     "id": "am-sadiq",
     "name": "الترجمة الأمهرية لمعاني القرآن - صادق وصاني (Sadiq & Sani)",
     "file_name": "am-sadiq.sqlite.gz",
@@ -1311,6 +1641,24 @@
     "id": "qoran-imqaddes",
     "name": "الترجمة المالطية لمعاني القرآن - القرآن المقدس (Il-Qoran Imqaddes)",
     "file_name": "qoran-imqaddes.sqlite.gz",
+    "size_mb": "1.46"
+  },
+  {
+    "id": "qc-233-hebrew",
+    "name": "الترجمة العبرية لمعاني القرآن - مركز دار السلام (Dar Al-Salam Center)",
+    "file_name": "qc-233-hebrew.sqlite.gz",
+    "size_mb": "1.40"
+  },
+  {
+    "id": "mrn-unknown",
+    "name": "الترجمة الماراناوية لمعاني القرآن - ترجمة ماراناوية (Maranao)",
+    "file_name": "mrn-unknown.sqlite.gz",
+    "size_mb": "1.40"
+  },
+  {
+    "id": "qc-798-yau",
+    "name": "الترجمة الياؤو لمعاني القرآن - عبد الحميد سيليكا (Abdul Hamid Silika)",
+    "file_name": "qc-798-yau.sqlite.gz",
     "size_mb": "1.46"
   },
   {
